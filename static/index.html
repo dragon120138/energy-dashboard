@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全国电力运行态势分析系统</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading" class="loading">
+        <div class="loading-spinner"></div>
+        <p>正在加载电力数据...</p>
+    </div>
+
+    <div class="app" style="display:none" id="app">
+        <header class="header">
+            <div class="header-left">
+                <span class="header-icon">⚡</span>
+                <div>
+                    <h1>全国电力运行态势分析系统</h1>
+                    <span class="subtitle">National Electricity Operation Dashboard · 数据来源: 国家统计局/能源局/中电联</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="metric-toggle">
+                    <button class="metric-btn active" data-metric="generation">发电量</button>
+                    <button class="metric-btn" data-metric="consumption">消费量</button>
+                    <button class="metric-btn" data-metric="netflow">净流入</button>
+                </div>
+                <div class="month-control">
+                    <button id="play-btn" title="播放/暂停">▶</button>
+                    <input type="range" id="month-slider" min="0" max="11" value="0" class="slider">
+                    <span id="month-label" class="month-label">2024-07</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="indicators">
+            <div class="ind-card">
+                <div class="ind-label">全国发电量</div>
+                <div class="ind-value" id="total-gen">--</div>
+                <div class="ind-unit">TWh</div>
+            </div>
+            <div class="ind-card">
+                <div class="ind-label">全国消费量</div>
+                <div class="ind-value" id="total-cons">--</div>
+                <div class="ind-unit">TWh</div>
+            </div>
+            <div class="ind-card">
+                <div class="ind-label">跨省输电量</div>
+                <div class="ind-value" id="total-flow">--</div>
+                <div class="ind-unit">TWh</div>
+            </div>
+            <div class="ind-card">
+                <div class="ind-label">新能源占比</div>
+                <div class="ind-value" id="renewable-ratio">--</div>
+                <div class="ind-unit">%</div>
+            </div>
+        </div>
+
+        <main class="main">
+            <div class="map-container">
+                <div id="map-chart"></div>
+                <div class="map-legend">
+                    <span class="legend-item"><span class="dot" style="background:#ff6b35"></span>跨省输电</span>
+                    <span class="legend-item"><span class="dot" style="background:#00d4ff"></span>发电量</span>
+                    <span class="legend-item">箭头粗细 = 输电规模</span>
+                </div>
+            </div>
+            <aside class="side-panel">
+                <div class="panel-header">
+                    <h2 id="province-name">📋 点击省份查看详情</h2>
+                </div>
+                <div class="panel-stats" id="province-stats">
+                    <div class="stat-row"><span>总发电量</span><span class="stat-val" id="stat-gen">--</span></div>
+                    <div class="stat-row"><span>总消费量</span><span class="stat-val" id="stat-cons">--</span></div>
+                    <div class="stat-row"><span>净流入</span><span class="stat-val" id="stat-netflow">--</span></div>
+                    <div class="stat-row"><span>自给率</span><span class="stat-val" id="stat-self-suff">--</span></div>
+                </div>
+                <div class="chart-box">
+                    <h3>🔋 发电结构</h3>
+                    <div id="pie-chart" style="height:180px"></div>
+                </div>
+                <div class="chart-box">
+                    <h3>📈 12月趋势</h3>
+                    <div id="trend-chart" style="height:180px"></div>
+                </div>
+            </aside>
+        </main>
+
+        <footer class="chat-section">
+            <div class="chat-header">
+                <span class="chat-title">🤖 AI政策助手 · 国家能源局干部助理</span>
+                <div class="chat-suggestions">
+                    <button class="suggestion-btn" data-prompt="分析当前全国电力供需形势，指出潜在风险点">供需形势</button>
+                    <button class="suggestion-btn" data-prompt="分析跨省电力输送格局，提出优化方向">跨省输电</button>
+                    <button class="suggestion-btn" data-prompt="评估新能源发展现状与并网消纳挑战">新能源</button>
+                    <button class="suggestion-btn" data-prompt="电力市场化改革最新进展与推进建议">电改进展</button>
+                </div>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="chat-msg assistant">
+                    <div class="msg-avatar">⚡</div>
+                    <div class="msg-bubble">您好，我是国家能源局干部助理。可分析电力供需、跨省输电、新能源发展等议题，提供政策建议。请点击地图查看各省详情，或直接提问。</div>
+                </div>
+            </div>
+            <div class="chat-input-row">
+                <input type="text" id="chat-input" placeholder="输入政策分析问题..." autocomplete="off">
+                <button id="chat-send">发送</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

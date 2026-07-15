@@ -1,0 +1,5316 @@
+{
+  "meta": {
+    "title": "全国电力运行态势分析系统",
+    "generated_at": "2025-07-13",
+    "data_period": "2024-07 ~ 2025-06",
+    "unit": "TWh",
+    "sources": [
+      "国家统计局月度统计数据",
+      "国家能源局电力业务资质许可",
+      "中国电力企业联合会统计分析"
+    ],
+    "note": "基于公开统计年鉴数据估算，含季节性调整，仅供分析参考"
+  },
+  "months": [
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06"
+  ],
+  "provinces": {
+    "北京市": {
+      "coords": [
+        116.4,
+        39.9
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 4.41,
+            "hydro": 0.05,
+            "wind": 0.12,
+            "solar": 0.24,
+            "nuclear": 0.0
+          },
+          "consumption": 9.88,
+          "import": 5.3,
+          "export": 0.11
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 4.35,
+            "hydro": 0.05,
+            "wind": 0.12,
+            "solar": 0.23,
+            "nuclear": 0.0
+          },
+          "consumption": 9.6,
+          "import": 5.22,
+          "export": 0.12
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 3.74,
+            "hydro": 0.05,
+            "wind": 0.14,
+            "solar": 0.2,
+            "nuclear": 0.0
+          },
+          "consumption": 8.6,
+          "import": 4.46,
+          "export": 0.1
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 3.51,
+            "hydro": 0.04,
+            "wind": 0.16,
+            "solar": 0.18,
+            "nuclear": 0.0
+          },
+          "consumption": 7.7,
+          "import": 4.12,
+          "export": 0.09
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 3.62,
+            "hydro": 0.04,
+            "wind": 0.18,
+            "solar": 0.15,
+            "nuclear": 0.0
+          },
+          "consumption": 8.13,
+          "import": 4.37,
+          "export": 0.1
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 4.23,
+            "hydro": 0.03,
+            "wind": 0.18,
+            "solar": 0.13,
+            "nuclear": 0.0
+          },
+          "consumption": 9.2,
+          "import": 4.83,
+          "export": 0.11
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 4.21,
+            "hydro": 0.03,
+            "wind": 0.19,
+            "solar": 0.12,
+            "nuclear": 0.0
+          },
+          "consumption": 9.59,
+          "import": 4.99,
+          "export": 0.11
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 3.73,
+            "hydro": 0.03,
+            "wind": 0.18,
+            "solar": 0.13,
+            "nuclear": 0.0
+          },
+          "consumption": 8.57,
+          "import": 4.52,
+          "export": 0.1
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 3.68,
+            "hydro": 0.04,
+            "wind": 0.17,
+            "solar": 0.17,
+            "nuclear": 0.0
+          },
+          "consumption": 7.96,
+          "import": 4.2,
+          "export": 0.1
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 3.5,
+            "hydro": 0.04,
+            "wind": 0.16,
+            "solar": 0.2,
+            "nuclear": 0.0
+          },
+          "consumption": 7.63,
+          "import": 3.99,
+          "export": 0.09
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 3.62,
+            "hydro": 0.05,
+            "wind": 0.14,
+            "solar": 0.23,
+            "nuclear": 0.0
+          },
+          "consumption": 7.94,
+          "import": 4.4,
+          "export": 0.1
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 4.08,
+            "hydro": 0.05,
+            "wind": 0.12,
+            "solar": 0.24,
+            "nuclear": 0.0
+          },
+          "consumption": 9.31,
+          "import": 4.82,
+          "export": 0.11
+        }
+      }
+    },
+    "天津市": {
+      "coords": [
+        117.2,
+        39.1
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 5.63,
+            "hydro": 0.0,
+            "wind": 0.25,
+            "solar": 0.18,
+            "nuclear": 0.0
+          },
+          "consumption": 8.16,
+          "import": 2.33,
+          "export": 0.35
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 5.39,
+            "hydro": 0.0,
+            "wind": 0.23,
+            "solar": 0.17,
+            "nuclear": 0.0
+          },
+          "consumption": 8.27,
+          "import": 2.35,
+          "export": 0.34
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 4.75,
+            "hydro": 0.0,
+            "wind": 0.28,
+            "solar": 0.16,
+            "nuclear": 0.0
+          },
+          "consumption": 7.06,
+          "import": 2.01,
+          "export": 0.29
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 4.34,
+            "hydro": 0.0,
+            "wind": 0.34,
+            "solar": 0.14,
+            "nuclear": 0.0
+          },
+          "consumption": 6.23,
+          "import": 1.75,
+          "export": 0.28
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 4.62,
+            "hydro": 0.0,
+            "wind": 0.36,
+            "solar": 0.11,
+            "nuclear": 0.0
+          },
+          "consumption": 6.83,
+          "import": 1.85,
+          "export": 0.28
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 5.09,
+            "hydro": 0.0,
+            "wind": 0.38,
+            "solar": 0.1,
+            "nuclear": 0.0
+          },
+          "consumption": 7.72,
+          "import": 2.17,
+          "export": 0.34
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 5.2,
+            "hydro": 0.0,
+            "wind": 0.38,
+            "solar": 0.09,
+            "nuclear": 0.0
+          },
+          "consumption": 7.61,
+          "import": 2.27,
+          "export": 0.33
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 4.73,
+            "hydro": 0.0,
+            "wind": 0.35,
+            "solar": 0.1,
+            "nuclear": 0.0
+          },
+          "consumption": 7.04,
+          "import": 1.97,
+          "export": 0.29
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 4.4,
+            "hydro": 0.0,
+            "wind": 0.34,
+            "solar": 0.13,
+            "nuclear": 0.0
+          },
+          "consumption": 6.48,
+          "import": 1.87,
+          "export": 0.29
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 4.2,
+            "hydro": 0.0,
+            "wind": 0.32,
+            "solar": 0.15,
+            "nuclear": 0.0
+          },
+          "consumption": 6.41,
+          "import": 1.83,
+          "export": 0.26
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 4.4,
+            "hydro": 0.0,
+            "wind": 0.28,
+            "solar": 0.16,
+            "nuclear": 0.0
+          },
+          "consumption": 6.72,
+          "import": 1.96,
+          "export": 0.28
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 5.19,
+            "hydro": 0.0,
+            "wind": 0.26,
+            "solar": 0.18,
+            "nuclear": 0.0
+          },
+          "consumption": 7.68,
+          "import": 2.19,
+          "export": 0.33
+        }
+      }
+    },
+    "河北省": {
+      "coords": [
+        114.5,
+        38.0
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 26.9,
+            "hydro": 0.56,
+            "wind": 2.79,
+            "solar": 1.84,
+            "nuclear": 0.0
+          },
+          "consumption": 33.57,
+          "import": 5.92,
+          "export": 2.35
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 28.08,
+            "hydro": 0.56,
+            "wind": 2.86,
+            "solar": 1.69,
+            "nuclear": 0.0
+          },
+          "consumption": 33.91,
+          "import": 5.72,
+          "export": 2.24
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 23.58,
+            "hydro": 0.51,
+            "wind": 3.11,
+            "solar": 1.6,
+            "nuclear": 0.0
+          },
+          "consumption": 29.86,
+          "import": 5.14,
+          "export": 2.06
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 21.45,
+            "hydro": 0.46,
+            "wind": 3.77,
+            "solar": 1.33,
+            "nuclear": 0.0
+          },
+          "consumption": 27.13,
+          "import": 4.51,
+          "export": 1.83
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 21.96,
+            "hydro": 0.4,
+            "wind": 4.2,
+            "solar": 1.15,
+            "nuclear": 0.0
+          },
+          "consumption": 29.29,
+          "import": 4.63,
+          "export": 1.86
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 26.27,
+            "hydro": 0.35,
+            "wind": 4.31,
+            "solar": 0.95,
+            "nuclear": 0.0
+          },
+          "consumption": 32.5,
+          "import": 5.53,
+          "export": 2.22
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 26.0,
+            "hydro": 0.33,
+            "wind": 4.38,
+            "solar": 0.92,
+            "nuclear": 0.0
+          },
+          "consumption": 33.43,
+          "import": 5.41,
+          "export": 2.19
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 23.99,
+            "hydro": 0.32,
+            "wind": 4.15,
+            "solar": 0.99,
+            "nuclear": 0.0
+          },
+          "consumption": 29.92,
+          "import": 5.15,
+          "export": 2.06
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 21.98,
+            "hydro": 0.37,
+            "wind": 3.97,
+            "solar": 1.31,
+            "nuclear": 0.0
+          },
+          "consumption": 29.15,
+          "import": 4.71,
+          "export": 1.86
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 21.8,
+            "hydro": 0.43,
+            "wind": 3.7,
+            "solar": 1.54,
+            "nuclear": 0.0
+          },
+          "consumption": 26.2,
+          "import": 4.59,
+          "export": 1.78
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 22.78,
+            "hydro": 0.51,
+            "wind": 3.25,
+            "solar": 1.61,
+            "nuclear": 0.0
+          },
+          "consumption": 28.59,
+          "import": 4.69,
+          "export": 1.91
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 26.47,
+            "hydro": 0.54,
+            "wind": 3.0,
+            "solar": 1.77,
+            "nuclear": 0.0
+          },
+          "consumption": 33.8,
+          "import": 5.61,
+          "export": 2.15
+        }
+      }
+    },
+    "山西省": {
+      "coords": [
+        112.5,
+        37.9
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 30.45,
+            "hydro": 0.33,
+            "wind": 2.33,
+            "solar": 1.46,
+            "nuclear": 0.0
+          },
+          "consumption": 24.94,
+          "import": 0.58,
+          "export": 11.54
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 30.46,
+            "hydro": 0.32,
+            "wind": 2.34,
+            "solar": 1.41,
+            "nuclear": 0.0
+          },
+          "consumption": 25.37,
+          "import": 0.59,
+          "export": 11.56
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 26.04,
+            "hydro": 0.29,
+            "wind": 2.67,
+            "solar": 1.29,
+            "nuclear": 0.0
+          },
+          "consumption": 22.48,
+          "import": 0.51,
+          "export": 9.83
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 23.58,
+            "hydro": 0.26,
+            "wind": 3.36,
+            "solar": 1.1,
+            "nuclear": 0.0
+          },
+          "consumption": 19.94,
+          "import": 0.44,
+          "export": 9.23
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 25.82,
+            "hydro": 0.25,
+            "wind": 3.67,
+            "solar": 0.92,
+            "nuclear": 0.0
+          },
+          "consumption": 21.2,
+          "import": 0.47,
+          "export": 9.75
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 29.79,
+            "hydro": 0.21,
+            "wind": 3.82,
+            "solar": 0.77,
+            "nuclear": 0.0
+          },
+          "consumption": 23.63,
+          "import": 0.56,
+          "export": 11.24
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 28.77,
+            "hydro": 0.2,
+            "wind": 3.74,
+            "solar": 0.71,
+            "nuclear": 0.0
+          },
+          "consumption": 23.8,
+          "import": 0.53,
+          "export": 10.8
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 26.33,
+            "hydro": 0.2,
+            "wind": 3.7,
+            "solar": 0.77,
+            "nuclear": 0.0
+          },
+          "consumption": 21.87,
+          "import": 0.51,
+          "export": 10.02
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 25.94,
+            "hydro": 0.22,
+            "wind": 3.55,
+            "solar": 1.0,
+            "nuclear": 0.0
+          },
+          "consumption": 20.61,
+          "import": 0.46,
+          "export": 9.46
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 24.27,
+            "hydro": 0.25,
+            "wind": 3.17,
+            "solar": 1.2,
+            "nuclear": 0.0
+          },
+          "consumption": 19.89,
+          "import": 0.44,
+          "export": 9.11
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 24.51,
+            "hydro": 0.31,
+            "wind": 2.86,
+            "solar": 1.34,
+            "nuclear": 0.0
+          },
+          "consumption": 21.11,
+          "import": 0.47,
+          "export": 9.25
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 29.55,
+            "hydro": 0.33,
+            "wind": 2.52,
+            "solar": 1.47,
+            "nuclear": 0.0
+          },
+          "consumption": 23.91,
+          "import": 0.54,
+          "export": 10.94
+        }
+      }
+    },
+    "内蒙古自治区": {
+      "coords": [
+        111.7,
+        40.8
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 38.01,
+            "hydro": 1.09,
+            "wind": 6.26,
+            "solar": 3.58,
+            "nuclear": 0.0
+          },
+          "consumption": 34.87,
+          "import": 0.0,
+          "export": 20.84
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 37.78,
+            "hydro": 1.1,
+            "wind": 6.21,
+            "solar": 3.41,
+            "nuclear": 0.0
+          },
+          "consumption": 34.67,
+          "import": 0.0,
+          "export": 20.66
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 33.13,
+            "hydro": 0.98,
+            "wind": 7.19,
+            "solar": 3.23,
+            "nuclear": 0.0
+          },
+          "consumption": 29.41,
+          "import": 0.0,
+          "export": 18.02
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 30.16,
+            "hydro": 0.89,
+            "wind": 8.97,
+            "solar": 2.74,
+            "nuclear": 0.0
+          },
+          "consumption": 26.55,
+          "import": 0.0,
+          "export": 15.74
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 31.1,
+            "hydro": 0.8,
+            "wind": 9.8,
+            "solar": 2.19,
+            "nuclear": 0.0
+          },
+          "consumption": 28.72,
+          "import": 0.0,
+          "export": 17.3
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 36.56,
+            "hydro": 0.69,
+            "wind": 10.09,
+            "solar": 1.89,
+            "nuclear": 0.0
+          },
+          "consumption": 33.53,
+          "import": 0.0,
+          "export": 19.71
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 35.86,
+            "hydro": 0.67,
+            "wind": 10.01,
+            "solar": 1.75,
+            "nuclear": 0.0
+          },
+          "consumption": 33.69,
+          "import": 0.0,
+          "export": 20.16
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 33.58,
+            "hydro": 0.67,
+            "wind": 9.65,
+            "solar": 2.0,
+            "nuclear": 0.0
+          },
+          "consumption": 30.2,
+          "import": 0.0,
+          "export": 18.01
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 32.21,
+            "hydro": 0.75,
+            "wind": 9.42,
+            "solar": 2.59,
+            "nuclear": 0.0
+          },
+          "consumption": 28.09,
+          "import": 0.0,
+          "export": 17.24
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 30.4,
+            "hydro": 0.85,
+            "wind": 8.46,
+            "solar": 2.96,
+            "nuclear": 0.0
+          },
+          "consumption": 26.65,
+          "import": 0.0,
+          "export": 16.02
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 31.66,
+            "hydro": 0.98,
+            "wind": 7.48,
+            "solar": 3.34,
+            "nuclear": 0.0
+          },
+          "consumption": 27.75,
+          "import": 0.0,
+          "export": 17.14
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 36.39,
+            "hydro": 1.08,
+            "wind": 6.77,
+            "solar": 3.69,
+            "nuclear": 0.0
+          },
+          "consumption": 33.39,
+          "import": 0.0,
+          "export": 20.12
+        }
+      }
+    },
+    "辽宁省": {
+      "coords": [
+        123.4,
+        41.8
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 16.27,
+            "hydro": 1.07,
+            "wind": 1.19,
+            "solar": 0.61,
+            "nuclear": 1.02
+          },
+          "consumption": 21.26,
+          "import": 2.29,
+          "export": 0.58
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 16.43,
+            "hydro": 1.11,
+            "wind": 1.18,
+            "solar": 0.57,
+            "nuclear": 1.0
+          },
+          "consumption": 20.12,
+          "import": 2.28,
+          "export": 0.58
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 14.17,
+            "hydro": 0.98,
+            "wind": 1.35,
+            "solar": 0.51,
+            "nuclear": 1.01
+          },
+          "consumption": 17.49,
+          "import": 1.99,
+          "export": 0.5
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 12.46,
+            "hydro": 0.91,
+            "wind": 1.61,
+            "solar": 0.45,
+            "nuclear": 0.97
+          },
+          "consumption": 16.08,
+          "import": 1.77,
+          "export": 0.45
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 13.75,
+            "hydro": 0.79,
+            "wind": 1.83,
+            "solar": 0.38,
+            "nuclear": 0.99
+          },
+          "consumption": 16.67,
+          "import": 1.85,
+          "export": 0.48
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 16.15,
+            "hydro": 0.69,
+            "wind": 1.89,
+            "solar": 0.33,
+            "nuclear": 1.01
+          },
+          "consumption": 20.1,
+          "import": 2.26,
+          "export": 0.54
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 15.22,
+            "hydro": 0.64,
+            "wind": 1.83,
+            "solar": 0.3,
+            "nuclear": 1.0
+          },
+          "consumption": 19.46,
+          "import": 2.23,
+          "export": 0.56
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 13.97,
+            "hydro": 0.65,
+            "wind": 1.83,
+            "solar": 0.32,
+            "nuclear": 1.02
+          },
+          "consumption": 18.5,
+          "import": 1.95,
+          "export": 0.49
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 13.38,
+            "hydro": 0.76,
+            "wind": 1.77,
+            "solar": 0.42,
+            "nuclear": 1.01
+          },
+          "consumption": 16.66,
+          "import": 1.92,
+          "export": 0.48
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 12.52,
+            "hydro": 0.86,
+            "wind": 1.61,
+            "solar": 0.5,
+            "nuclear": 0.98
+          },
+          "consumption": 16.67,
+          "import": 1.83,
+          "export": 0.45
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 13.48,
+            "hydro": 0.99,
+            "wind": 1.43,
+            "solar": 0.54,
+            "nuclear": 1.02
+          },
+          "consumption": 17.43,
+          "import": 1.86,
+          "export": 0.49
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 15.8,
+            "hydro": 1.12,
+            "wind": 1.29,
+            "solar": 0.6,
+            "nuclear": 1.01
+          },
+          "consumption": 20.35,
+          "import": 2.17,
+          "export": 0.56
+        }
+      }
+    },
+    "吉林省": {
+      "coords": [
+        125.3,
+        43.9
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 6.57,
+            "hydro": 2.2,
+            "wind": 1.2,
+            "solar": 0.36,
+            "nuclear": 0.0
+          },
+          "consumption": 9.39,
+          "import": 0.59,
+          "export": 1.12
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 6.71,
+            "hydro": 2.17,
+            "wind": 1.2,
+            "solar": 0.35,
+            "nuclear": 0.0
+          },
+          "consumption": 8.94,
+          "import": 0.59,
+          "export": 1.13
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 5.6,
+            "hydro": 2.04,
+            "wind": 1.34,
+            "solar": 0.32,
+            "nuclear": 0.0
+          },
+          "consumption": 7.89,
+          "import": 0.49,
+          "export": 1.03
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 5.0,
+            "hydro": 1.82,
+            "wind": 1.65,
+            "solar": 0.27,
+            "nuclear": 0.0
+          },
+          "consumption": 7.26,
+          "import": 0.45,
+          "export": 0.92
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 5.28,
+            "hydro": 1.57,
+            "wind": 1.82,
+            "solar": 0.22,
+            "nuclear": 0.0
+          },
+          "consumption": 7.59,
+          "import": 0.48,
+          "export": 0.95
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 6.36,
+            "hydro": 1.39,
+            "wind": 1.9,
+            "solar": 0.19,
+            "nuclear": 0.0
+          },
+          "consumption": 8.6,
+          "import": 0.54,
+          "export": 1.07
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 6.28,
+            "hydro": 1.32,
+            "wind": 1.84,
+            "solar": 0.18,
+            "nuclear": 0.0
+          },
+          "consumption": 8.92,
+          "import": 0.57,
+          "export": 1.1
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 5.63,
+            "hydro": 1.27,
+            "wind": 1.77,
+            "solar": 0.19,
+            "nuclear": 0.0
+          },
+          "consumption": 7.77,
+          "import": 0.5,
+          "export": 0.99
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 5.57,
+            "hydro": 1.5,
+            "wind": 1.75,
+            "solar": 0.25,
+            "nuclear": 0.0
+          },
+          "consumption": 7.6,
+          "import": 0.49,
+          "export": 0.95
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 5.12,
+            "hydro": 1.69,
+            "wind": 1.55,
+            "solar": 0.29,
+            "nuclear": 0.0
+          },
+          "consumption": 7.19,
+          "import": 0.46,
+          "export": 0.89
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 5.28,
+            "hydro": 2.02,
+            "wind": 1.39,
+            "solar": 0.32,
+            "nuclear": 0.0
+          },
+          "consumption": 7.51,
+          "import": 0.49,
+          "export": 0.93
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 6.37,
+            "hydro": 2.21,
+            "wind": 1.3,
+            "solar": 0.35,
+            "nuclear": 0.0
+          },
+          "consumption": 8.77,
+          "import": 0.55,
+          "export": 1.12
+        }
+      }
+    },
+    "黑龙江省": {
+      "coords": [
+        126.6,
+        45.7
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 9.0,
+            "hydro": 1.09,
+            "wind": 1.21,
+            "solar": 0.36,
+            "nuclear": 0.0
+          },
+          "consumption": 10.63,
+          "import": 0.56,
+          "export": 1.7
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 8.82,
+            "hydro": 1.08,
+            "wind": 1.18,
+            "solar": 0.34,
+            "nuclear": 0.0
+          },
+          "consumption": 10.32,
+          "import": 0.58,
+          "export": 1.7
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 7.48,
+            "hydro": 1.01,
+            "wind": 1.37,
+            "solar": 0.31,
+            "nuclear": 0.0
+          },
+          "consumption": 9.23,
+          "import": 0.51,
+          "export": 1.51
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 6.91,
+            "hydro": 0.92,
+            "wind": 1.64,
+            "solar": 0.27,
+            "nuclear": 0.0
+          },
+          "consumption": 8.3,
+          "import": 0.46,
+          "export": 1.32
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 7.08,
+            "hydro": 0.79,
+            "wind": 1.83,
+            "solar": 0.23,
+            "nuclear": 0.0
+          },
+          "consumption": 8.36,
+          "import": 0.48,
+          "export": 1.44
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 8.58,
+            "hydro": 0.7,
+            "wind": 1.87,
+            "solar": 0.19,
+            "nuclear": 0.0
+          },
+          "consumption": 9.86,
+          "import": 0.54,
+          "export": 1.63
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 8.16,
+            "hydro": 0.67,
+            "wind": 1.91,
+            "solar": 0.18,
+            "nuclear": 0.0
+          },
+          "consumption": 10.2,
+          "import": 0.56,
+          "export": 1.63
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 7.39,
+            "hydro": 0.66,
+            "wind": 1.8,
+            "solar": 0.2,
+            "nuclear": 0.0
+          },
+          "consumption": 8.83,
+          "import": 0.5,
+          "export": 1.51
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 7.22,
+            "hydro": 0.73,
+            "wind": 1.71,
+            "solar": 0.25,
+            "nuclear": 0.0
+          },
+          "consumption": 8.73,
+          "import": 0.47,
+          "export": 1.44
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 6.75,
+            "hydro": 0.87,
+            "wind": 1.6,
+            "solar": 0.3,
+            "nuclear": 0.0
+          },
+          "consumption": 8.01,
+          "import": 0.45,
+          "export": 1.39
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 7.18,
+            "hydro": 1.0,
+            "wind": 1.47,
+            "solar": 0.33,
+            "nuclear": 0.0
+          },
+          "consumption": 8.51,
+          "import": 0.47,
+          "export": 1.41
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 8.49,
+            "hydro": 1.11,
+            "wind": 1.29,
+            "solar": 0.35,
+            "nuclear": 0.0
+          },
+          "consumption": 10.15,
+          "import": 0.55,
+          "export": 1.67
+        }
+      }
+    },
+    "上海市": {
+      "coords": [
+        121.5,
+        31.2
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 6.41,
+            "hydro": 0.0,
+            "wind": 0.16,
+            "solar": 0.12,
+            "nuclear": 0.0
+          },
+          "consumption": 16.15,
+          "import": 9.23,
+          "export": 0.22
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 6.75,
+            "hydro": 0.0,
+            "wind": 0.16,
+            "solar": 0.11,
+            "nuclear": 0.0
+          },
+          "consumption": 16.1,
+          "import": 9.32,
+          "export": 0.23
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 5.62,
+            "hydro": 0.0,
+            "wind": 0.19,
+            "solar": 0.1,
+            "nuclear": 0.0
+          },
+          "consumption": 13.9,
+          "import": 8.2,
+          "export": 0.2
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 5.25,
+            "hydro": 0.0,
+            "wind": 0.22,
+            "solar": 0.09,
+            "nuclear": 0.0
+          },
+          "consumption": 12.93,
+          "import": 7.2,
+          "export": 0.18
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 5.34,
+            "hydro": 0.0,
+            "wind": 0.24,
+            "solar": 0.08,
+            "nuclear": 0.0
+          },
+          "consumption": 13.02,
+          "import": 7.62,
+          "export": 0.19
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 6.29,
+            "hydro": 0.0,
+            "wind": 0.25,
+            "solar": 0.06,
+            "nuclear": 0.0
+          },
+          "consumption": 15.58,
+          "import": 8.84,
+          "export": 0.22
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 6.37,
+            "hydro": 0.0,
+            "wind": 0.25,
+            "solar": 0.06,
+            "nuclear": 0.0
+          },
+          "consumption": 15.29,
+          "import": 8.89,
+          "export": 0.22
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 5.86,
+            "hydro": 0.0,
+            "wind": 0.23,
+            "solar": 0.07,
+            "nuclear": 0.0
+          },
+          "consumption": 14.31,
+          "import": 8.18,
+          "export": 0.2
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 5.42,
+            "hydro": 0.0,
+            "wind": 0.23,
+            "solar": 0.08,
+            "nuclear": 0.0
+          },
+          "consumption": 13.02,
+          "import": 7.59,
+          "export": 0.2
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 5.08,
+            "hydro": 0.0,
+            "wind": 0.21,
+            "solar": 0.1,
+            "nuclear": 0.0
+          },
+          "consumption": 12.87,
+          "import": 7.15,
+          "export": 0.18
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 5.49,
+            "hydro": 0.0,
+            "wind": 0.19,
+            "solar": 0.11,
+            "nuclear": 0.0
+          },
+          "consumption": 13.4,
+          "import": 7.79,
+          "export": 0.2
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 6.36,
+            "hydro": 0.0,
+            "wind": 0.17,
+            "solar": 0.12,
+            "nuclear": 0.0
+          },
+          "consumption": 15.35,
+          "import": 8.9,
+          "export": 0.23
+        }
+      }
+    },
+    "江苏省": {
+      "coords": [
+        118.8,
+        32.0
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 37.2,
+            "hydro": 1.12,
+            "wind": 1.98,
+            "solar": 1.79,
+            "nuclear": 1.96
+          },
+          "consumption": 51.85,
+          "import": 9.24,
+          "export": 2.34
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 37.48,
+            "hydro": 1.07,
+            "wind": 2.04,
+            "solar": 1.74,
+            "nuclear": 1.97
+          },
+          "consumption": 53.03,
+          "import": 9.0,
+          "export": 2.29
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 32.76,
+            "hydro": 0.99,
+            "wind": 2.18,
+            "solar": 1.6,
+            "nuclear": 2.05
+          },
+          "consumption": 45.48,
+          "import": 7.84,
+          "export": 1.99
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 29.65,
+            "hydro": 0.9,
+            "wind": 2.77,
+            "solar": 1.34,
+            "nuclear": 1.97
+          },
+          "consumption": 41.34,
+          "import": 7.07,
+          "export": 1.79
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 31.56,
+            "hydro": 0.79,
+            "wind": 3.01,
+            "solar": 1.13,
+            "nuclear": 2.06
+          },
+          "consumption": 42.22,
+          "import": 7.82,
+          "export": 1.92
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 36.08,
+            "hydro": 0.7,
+            "wind": 3.16,
+            "solar": 0.99,
+            "nuclear": 1.95
+          },
+          "consumption": 49.82,
+          "import": 8.8,
+          "export": 2.25
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 36.11,
+            "hydro": 0.66,
+            "wind": 3.15,
+            "solar": 0.89,
+            "nuclear": 2.02
+          },
+          "consumption": 49.86,
+          "import": 8.89,
+          "export": 2.23
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 33.57,
+            "hydro": 0.66,
+            "wind": 3.02,
+            "solar": 1.0,
+            "nuclear": 2.02
+          },
+          "consumption": 44.48,
+          "import": 7.97,
+          "export": 2.01
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 32.03,
+            "hydro": 0.73,
+            "wind": 2.84,
+            "solar": 1.29,
+            "nuclear": 1.96
+          },
+          "consumption": 41.81,
+          "import": 7.62,
+          "export": 1.95
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 29.98,
+            "hydro": 0.87,
+            "wind": 2.68,
+            "solar": 1.48,
+            "nuclear": 2.04
+          },
+          "consumption": 40.46,
+          "import": 7.33,
+          "export": 1.83
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 31.28,
+            "hydro": 0.98,
+            "wind": 2.44,
+            "solar": 1.61,
+            "nuclear": 2.06
+          },
+          "consumption": 43.67,
+          "import": 7.7,
+          "export": 1.95
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 37.6,
+            "hydro": 1.12,
+            "wind": 2.11,
+            "solar": 1.83,
+            "nuclear": 1.94
+          },
+          "consumption": 49.61,
+          "import": 8.78,
+          "export": 2.22
+        }
+      }
+    },
+    "浙江省": {
+      "coords": [
+        120.2,
+        30.3
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 22.08,
+            "hydro": 2.81,
+            "wind": 0.82,
+            "solar": 0.99,
+            "nuclear": 2.44
+          },
+          "consumption": 33.95,
+          "import": 7.82,
+          "export": 1.18
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 21.93,
+            "hydro": 2.87,
+            "wind": 0.79,
+            "solar": 0.9,
+            "nuclear": 2.55
+          },
+          "consumption": 35.35,
+          "import": 7.95,
+          "export": 1.14
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 18.59,
+            "hydro": 2.46,
+            "wind": 0.89,
+            "solar": 0.84,
+            "nuclear": 2.44
+          },
+          "consumption": 30.7,
+          "import": 6.85,
+          "export": 1.0
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 17.27,
+            "hydro": 1.83,
+            "wind": 1.13,
+            "solar": 0.72,
+            "nuclear": 2.54
+          },
+          "consumption": 26.44,
+          "import": 6.27,
+          "export": 0.88
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 18.04,
+            "hydro": 1.39,
+            "wind": 1.23,
+            "solar": 0.58,
+            "nuclear": 2.48
+          },
+          "consumption": 28.4,
+          "import": 6.83,
+          "export": 0.97
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 20.4,
+            "hydro": 1.21,
+            "wind": 1.25,
+            "solar": 0.53,
+            "nuclear": 2.48
+          },
+          "consumption": 32.8,
+          "import": 7.56,
+          "export": 1.08
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 21.34,
+            "hydro": 1.1,
+            "wind": 1.26,
+            "solar": 0.48,
+            "nuclear": 2.51
+          },
+          "consumption": 32.05,
+          "import": 7.83,
+          "export": 1.08
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 18.57,
+            "hydro": 1.1,
+            "wind": 1.17,
+            "solar": 0.53,
+            "nuclear": 2.46
+          },
+          "consumption": 29.49,
+          "import": 7.16,
+          "export": 0.99
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 17.67,
+            "hydro": 1.33,
+            "wind": 1.12,
+            "solar": 0.69,
+            "nuclear": 2.45
+          },
+          "consumption": 27.87,
+          "import": 6.55,
+          "export": 0.93
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 17.27,
+            "hydro": 1.46,
+            "wind": 1.02,
+            "solar": 0.81,
+            "nuclear": 2.46
+          },
+          "consumption": 26.71,
+          "import": 6.18,
+          "export": 0.88
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 18.31,
+            "hydro": 2.0,
+            "wind": 0.96,
+            "solar": 0.88,
+            "nuclear": 2.54
+          },
+          "consumption": 28.52,
+          "import": 6.49,
+          "export": 0.95
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 21.46,
+            "hydro": 2.53,
+            "wind": 0.86,
+            "solar": 0.98,
+            "nuclear": 2.5
+          },
+          "consumption": 32.92,
+          "import": 7.91,
+          "export": 1.07
+        }
+      }
+    },
+    "安徽省": {
+      "coords": [
+        117.3,
+        31.8
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 19.64,
+            "hydro": 1.39,
+            "wind": 0.81,
+            "solar": 0.96,
+            "nuclear": 0.0
+          },
+          "consumption": 20.17,
+          "import": 0.0,
+          "export": 3.47
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 19.15,
+            "hydro": 1.38,
+            "wind": 0.81,
+            "solar": 0.92,
+            "nuclear": 0.0
+          },
+          "consumption": 21.31,
+          "import": 0.0,
+          "export": 3.44
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 17.21,
+            "hydro": 1.17,
+            "wind": 0.91,
+            "solar": 0.86,
+            "nuclear": 0.0
+          },
+          "consumption": 18.29,
+          "import": 0.0,
+          "export": 2.95
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 15.35,
+            "hydro": 0.89,
+            "wind": 1.09,
+            "solar": 0.72,
+            "nuclear": 0.0
+          },
+          "consumption": 15.81,
+          "import": 0.0,
+          "export": 2.73
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 16.12,
+            "hydro": 0.69,
+            "wind": 1.23,
+            "solar": 0.58,
+            "nuclear": 0.0
+          },
+          "consumption": 16.68,
+          "import": 0.0,
+          "export": 2.89
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 19.16,
+            "hydro": 0.6,
+            "wind": 1.26,
+            "solar": 0.52,
+            "nuclear": 0.0
+          },
+          "consumption": 19.35,
+          "import": 0.0,
+          "export": 3.33
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 19.09,
+            "hydro": 0.56,
+            "wind": 1.27,
+            "solar": 0.49,
+            "nuclear": 0.0
+          },
+          "consumption": 19.62,
+          "import": 0.0,
+          "export": 3.24
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 17.26,
+            "hydro": 0.54,
+            "wind": 1.17,
+            "solar": 0.53,
+            "nuclear": 0.0
+          },
+          "consumption": 18.28,
+          "import": 0.0,
+          "export": 3.06
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 16.58,
+            "hydro": 0.67,
+            "wind": 1.17,
+            "solar": 0.68,
+            "nuclear": 0.0
+          },
+          "consumption": 16.61,
+          "import": 0.0,
+          "export": 2.91
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 15.18,
+            "hydro": 0.74,
+            "wind": 1.06,
+            "solar": 0.79,
+            "nuclear": 0.0
+          },
+          "consumption": 15.72,
+          "import": 0.0,
+          "export": 2.71
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 16.15,
+            "hydro": 0.98,
+            "wind": 0.96,
+            "solar": 0.86,
+            "nuclear": 0.0
+          },
+          "consumption": 16.81,
+          "import": 0.0,
+          "export": 2.82
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 18.66,
+            "hydro": 1.32,
+            "wind": 0.86,
+            "solar": 0.96,
+            "nuclear": 0.0
+          },
+          "consumption": 19.27,
+          "import": 0.0,
+          "export": 3.32
+        }
+      }
+    },
+    "福建省": {
+      "coords": [
+        119.3,
+        26.0
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 13.25,
+            "hydro": 5.52,
+            "wind": 1.21,
+            "solar": 0.6,
+            "nuclear": 1.99
+          },
+          "consumption": 18.15,
+          "import": 0.58,
+          "export": 2.25
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 13.05,
+            "hydro": 5.53,
+            "wind": 1.21,
+            "solar": 0.57,
+            "nuclear": 2.02
+          },
+          "consumption": 17.9,
+          "import": 0.57,
+          "export": 2.31
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 11.06,
+            "hydro": 4.74,
+            "wind": 1.33,
+            "solar": 0.51,
+            "nuclear": 1.97
+          },
+          "consumption": 15.83,
+          "import": 0.49,
+          "export": 2.03
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 10.06,
+            "hydro": 3.57,
+            "wind": 1.67,
+            "solar": 0.45,
+            "nuclear": 2.04
+          },
+          "consumption": 14.66,
+          "import": 0.44,
+          "export": 1.84
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 10.53,
+            "hydro": 2.72,
+            "wind": 1.85,
+            "solar": 0.38,
+            "nuclear": 2.01
+          },
+          "consumption": 15.27,
+          "import": 0.48,
+          "export": 1.89
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 12.25,
+            "hydro": 2.33,
+            "wind": 1.86,
+            "solar": 0.33,
+            "nuclear": 2.01
+          },
+          "consumption": 17.95,
+          "import": 0.56,
+          "export": 2.15
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 12.8,
+            "hydro": 2.17,
+            "wind": 1.88,
+            "solar": 0.3,
+            "nuclear": 1.99
+          },
+          "consumption": 17.4,
+          "import": 0.54,
+          "export": 2.18
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 11.17,
+            "hydro": 2.2,
+            "wind": 1.76,
+            "solar": 0.33,
+            "nuclear": 2.05
+          },
+          "consumption": 15.86,
+          "import": 0.51,
+          "export": 2.04
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 11.03,
+            "hydro": 2.56,
+            "wind": 1.69,
+            "solar": 0.42,
+            "nuclear": 2.01
+          },
+          "consumption": 15.44,
+          "import": 0.48,
+          "export": 1.86
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 10.43,
+            "hydro": 3.0,
+            "wind": 1.6,
+            "solar": 0.51,
+            "nuclear": 1.99
+          },
+          "consumption": 14.77,
+          "import": 0.45,
+          "export": 1.81
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 10.91,
+            "hydro": 4.09,
+            "wind": 1.44,
+            "solar": 0.54,
+            "nuclear": 1.95
+          },
+          "consumption": 15.15,
+          "import": 0.47,
+          "export": 1.87
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 12.21,
+            "hydro": 5.2,
+            "wind": 1.26,
+            "solar": 0.6,
+            "nuclear": 1.95
+          },
+          "consumption": 17.95,
+          "import": 0.54,
+          "export": 2.25
+        }
+      }
+    },
+    "江西省": {
+      "coords": [
+        115.9,
+        28.7
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 8.93,
+            "hydro": 3.52,
+            "wind": 0.8,
+            "solar": 0.6,
+            "nuclear": 0.0
+          },
+          "consumption": 12.87,
+          "import": 0.59,
+          "export": 0.57
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 8.9,
+            "hydro": 3.53,
+            "wind": 0.79,
+            "solar": 0.57,
+            "nuclear": 0.0
+          },
+          "consumption": 12.32,
+          "import": 0.56,
+          "export": 0.59
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 7.53,
+            "hydro": 3.04,
+            "wind": 0.9,
+            "solar": 0.51,
+            "nuclear": 0.0
+          },
+          "consumption": 10.96,
+          "import": 0.5,
+          "export": 0.5
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 6.7,
+            "hydro": 2.23,
+            "wind": 1.09,
+            "solar": 0.45,
+            "nuclear": 0.0
+          },
+          "consumption": 9.96,
+          "import": 0.46,
+          "export": 0.45
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 7.03,
+            "hydro": 1.71,
+            "wind": 1.21,
+            "solar": 0.37,
+            "nuclear": 0.0
+          },
+          "consumption": 10.55,
+          "import": 0.49,
+          "export": 0.49
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 8.28,
+            "hydro": 1.51,
+            "wind": 1.22,
+            "solar": 0.32,
+            "nuclear": 0.0
+          },
+          "consumption": 12.24,
+          "import": 0.55,
+          "export": 0.55
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 8.58,
+            "hydro": 1.36,
+            "wind": 1.24,
+            "solar": 0.31,
+            "nuclear": 0.0
+          },
+          "consumption": 12.22,
+          "import": 0.56,
+          "export": 0.56
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 7.68,
+            "hydro": 1.38,
+            "wind": 1.21,
+            "solar": 0.32,
+            "nuclear": 0.0
+          },
+          "consumption": 10.91,
+          "import": 0.49,
+          "export": 0.49
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 7.41,
+            "hydro": 1.62,
+            "wind": 1.13,
+            "solar": 0.42,
+            "nuclear": 0.0
+          },
+          "consumption": 10.67,
+          "import": 0.46,
+          "export": 0.48
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 6.98,
+            "hydro": 1.92,
+            "wind": 1.02,
+            "solar": 0.5,
+            "nuclear": 0.0
+          },
+          "consumption": 9.68,
+          "import": 0.45,
+          "export": 0.44
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 7.36,
+            "hydro": 2.54,
+            "wind": 0.97,
+            "solar": 0.54,
+            "nuclear": 0.0
+          },
+          "consumption": 10.39,
+          "import": 0.48,
+          "export": 0.47
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 8.33,
+            "hydro": 3.21,
+            "wind": 0.86,
+            "solar": 0.6,
+            "nuclear": 0.0
+          },
+          "consumption": 11.96,
+          "import": 0.56,
+          "export": 0.55
+        }
+      }
+    },
+    "山东省": {
+      "coords": [
+        117.0,
+        36.7
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 42.35,
+            "hydro": 0.55,
+            "wind": 3.29,
+            "solar": 2.47,
+            "nuclear": 1.0
+          },
+          "consumption": 51.07,
+          "import": 5.71,
+          "export": 2.3
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 42.68,
+            "hydro": 0.56,
+            "wind": 3.26,
+            "solar": 2.25,
+            "nuclear": 0.99
+          },
+          "consumption": 52.19,
+          "import": 5.88,
+          "export": 2.31
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 35.24,
+            "hydro": 0.51,
+            "wind": 3.68,
+            "solar": 2.07,
+            "nuclear": 1.02
+          },
+          "consumption": 44.39,
+          "import": 5.12,
+          "export": 1.96
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 32.37,
+            "hydro": 0.46,
+            "wind": 4.33,
+            "solar": 1.79,
+            "nuclear": 0.99
+          },
+          "consumption": 39.35,
+          "import": 4.38,
+          "export": 1.8
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 33.75,
+            "hydro": 0.41,
+            "wind": 4.76,
+            "solar": 1.46,
+            "nuclear": 1.03
+          },
+          "consumption": 43.62,
+          "import": 4.79,
+          "export": 1.93
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 38.85,
+            "hydro": 0.35,
+            "wind": 5.1,
+            "solar": 1.32,
+            "nuclear": 0.98
+          },
+          "consumption": 50.11,
+          "import": 5.48,
+          "export": 2.13
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 38.71,
+            "hydro": 0.32,
+            "wind": 5.1,
+            "solar": 1.2,
+            "nuclear": 1.01
+          },
+          "consumption": 49.58,
+          "import": 5.37,
+          "export": 2.17
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 35.67,
+            "hydro": 0.32,
+            "wind": 4.78,
+            "solar": 1.32,
+            "nuclear": 1.0
+          },
+          "consumption": 43.95,
+          "import": 5.12,
+          "export": 2.01
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 33.3,
+            "hydro": 0.38,
+            "wind": 4.53,
+            "solar": 1.66,
+            "nuclear": 1.0
+          },
+          "consumption": 43.04,
+          "import": 4.68,
+          "export": 1.89
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 32.81,
+            "hydro": 0.41,
+            "wind": 4.32,
+            "solar": 1.95,
+            "nuclear": 1.0
+          },
+          "consumption": 40.52,
+          "import": 4.63,
+          "export": 1.81
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 34.07,
+            "hydro": 0.5,
+            "wind": 3.83,
+            "solar": 2.26,
+            "nuclear": 0.99
+          },
+          "consumption": 41.51,
+          "import": 4.83,
+          "export": 1.88
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 40.27,
+            "hydro": 0.55,
+            "wind": 3.46,
+            "solar": 2.43,
+            "nuclear": 0.99
+          },
+          "consumption": 48.15,
+          "import": 5.52,
+          "export": 2.24
+        }
+      }
+    },
+    "河南省": {
+      "coords": [
+        113.6,
+        34.8
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 21.42,
+            "hydro": 2.85,
+            "wind": 1.6,
+            "solar": 1.21,
+            "nuclear": 0.0
+          },
+          "consumption": 29.29,
+          "import": 3.36,
+          "export": 1.17
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 21.79,
+            "hydro": 2.77,
+            "wind": 1.56,
+            "solar": 1.13,
+            "nuclear": 0.0
+          },
+          "consumption": 29.5,
+          "import": 3.45,
+          "export": 1.18
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 19.05,
+            "hydro": 2.36,
+            "wind": 1.83,
+            "solar": 1.03,
+            "nuclear": 0.0
+          },
+          "consumption": 25.42,
+          "import": 3.07,
+          "export": 0.99
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 16.71,
+            "hydro": 1.79,
+            "wind": 2.25,
+            "solar": 0.91,
+            "nuclear": 0.0
+          },
+          "consumption": 22.35,
+          "import": 2.78,
+          "export": 0.9
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 18.05,
+            "hydro": 1.44,
+            "wind": 2.4,
+            "solar": 0.76,
+            "nuclear": 0.0
+          },
+          "consumption": 23.15,
+          "import": 2.87,
+          "export": 0.97
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 20.96,
+            "hydro": 1.19,
+            "wind": 2.44,
+            "solar": 0.66,
+            "nuclear": 0.0
+          },
+          "consumption": 27.67,
+          "import": 3.29,
+          "export": 1.11
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 20.71,
+            "hydro": 1.07,
+            "wind": 2.56,
+            "solar": 0.59,
+            "nuclear": 0.0
+          },
+          "consumption": 27.13,
+          "import": 3.4,
+          "export": 1.13
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 18.52,
+            "hydro": 1.11,
+            "wind": 2.38,
+            "solar": 0.66,
+            "nuclear": 0.0
+          },
+          "consumption": 25.68,
+          "import": 2.94,
+          "export": 1.01
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 18.35,
+            "hydro": 1.26,
+            "wind": 2.24,
+            "solar": 0.86,
+            "nuclear": 0.0
+          },
+          "consumption": 23.58,
+          "import": 2.86,
+          "export": 0.96
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 17.28,
+            "hydro": 1.54,
+            "wind": 2.08,
+            "solar": 1.02,
+            "nuclear": 0.0
+          },
+          "consumption": 22.54,
+          "import": 2.68,
+          "export": 0.91
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 17.78,
+            "hydro": 1.95,
+            "wind": 1.93,
+            "solar": 1.1,
+            "nuclear": 0.0
+          },
+          "consumption": 23.84,
+          "import": 2.81,
+          "export": 0.94
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 20.83,
+            "hydro": 2.68,
+            "wind": 1.68,
+            "solar": 1.23,
+            "nuclear": 0.0
+          },
+          "consumption": 26.88,
+          "import": 3.37,
+          "export": 1.1
+        }
+      }
+    },
+    "湖北省": {
+      "coords": [
+        114.3,
+        30.6
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 13.42,
+            "hydro": 20.93,
+            "wind": 0.78,
+            "solar": 0.61,
+            "nuclear": 0.0
+          },
+          "consumption": 20.48,
+          "import": 1.14,
+          "export": 11.2
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 13.14,
+            "hydro": 21.49,
+            "wind": 0.82,
+            "solar": 0.58,
+            "nuclear": 0.0
+          },
+          "consumption": 20.87,
+          "import": 1.17,
+          "export": 11.51
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 11.14,
+            "hydro": 17.68,
+            "wind": 0.88,
+            "solar": 0.53,
+            "nuclear": 0.0
+          },
+          "consumption": 18.06,
+          "import": 0.99,
+          "export": 10.18
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 10.29,
+            "hydro": 13.59,
+            "wind": 1.07,
+            "solar": 0.44,
+            "nuclear": 0.0
+          },
+          "consumption": 16.41,
+          "import": 0.9,
+          "export": 9.15
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 11.04,
+            "hydro": 10.23,
+            "wind": 1.23,
+            "solar": 0.38,
+            "nuclear": 0.0
+          },
+          "consumption": 17.28,
+          "import": 0.94,
+          "export": 9.72
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 12.75,
+            "hydro": 9.08,
+            "wind": 1.23,
+            "solar": 0.33,
+            "nuclear": 0.0
+          },
+          "consumption": 20.29,
+          "import": 1.07,
+          "export": 10.75
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 12.28,
+            "hydro": 8.08,
+            "wind": 1.24,
+            "solar": 0.3,
+            "nuclear": 0.0
+          },
+          "consumption": 20.32,
+          "import": 1.13,
+          "export": 11.23
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 11.23,
+            "hydro": 8.32,
+            "wind": 1.2,
+            "solar": 0.32,
+            "nuclear": 0.0
+          },
+          "consumption": 18.04,
+          "import": 1.0,
+          "export": 9.8
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 11.12,
+            "hydro": 9.55,
+            "wind": 1.16,
+            "solar": 0.43,
+            "nuclear": 0.0
+          },
+          "consumption": 17.45,
+          "import": 0.95,
+          "export": 9.69
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 9.97,
+            "hydro": 10.94,
+            "wind": 1.06,
+            "solar": 0.5,
+            "nuclear": 0.0
+          },
+          "consumption": 16.46,
+          "import": 0.9,
+          "export": 9.08
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 10.83,
+            "hydro": 15.11,
+            "wind": 0.94,
+            "solar": 0.57,
+            "nuclear": 0.0
+          },
+          "consumption": 17.41,
+          "import": 0.96,
+          "export": 9.38
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 12.22,
+            "hydro": 18.99,
+            "wind": 0.85,
+            "solar": 0.6,
+            "nuclear": 0.0
+          },
+          "consumption": 19.93,
+          "import": 1.09,
+          "export": 11.14
+        }
+      }
+    },
+    "湖南省": {
+      "coords": [
+        112.9,
+        28.2
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 8.86,
+            "hydro": 8.58,
+            "wind": 0.82,
+            "solar": 0.59,
+            "nuclear": 0.0
+          },
+          "consumption": 16.16,
+          "import": 1.14,
+          "export": 0.57
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 8.62,
+            "hydro": 8.27,
+            "wind": 0.78,
+            "solar": 0.57,
+            "nuclear": 0.0
+          },
+          "consumption": 16.21,
+          "import": 1.13,
+          "export": 0.59
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 7.44,
+            "hydro": 7.13,
+            "wind": 0.9,
+            "solar": 0.52,
+            "nuclear": 0.0
+          },
+          "consumption": 14.0,
+          "import": 1.0,
+          "export": 0.5
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 6.76,
+            "hydro": 5.25,
+            "wind": 1.13,
+            "solar": 0.45,
+            "nuclear": 0.0
+          },
+          "consumption": 12.38,
+          "import": 0.89,
+          "export": 0.44
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 7.22,
+            "hydro": 4.3,
+            "wind": 1.21,
+            "solar": 0.37,
+            "nuclear": 0.0
+          },
+          "consumption": 13.58,
+          "import": 0.95,
+          "export": 0.49
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 8.47,
+            "hydro": 3.66,
+            "wind": 1.24,
+            "solar": 0.32,
+            "nuclear": 0.0
+          },
+          "consumption": 15.12,
+          "import": 1.1,
+          "export": 0.54
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 8.36,
+            "hydro": 3.35,
+            "wind": 1.23,
+            "solar": 0.31,
+            "nuclear": 0.0
+          },
+          "consumption": 15.05,
+          "import": 1.13,
+          "export": 0.55
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 7.73,
+            "hydro": 3.27,
+            "wind": 1.23,
+            "solar": 0.33,
+            "nuclear": 0.0
+          },
+          "consumption": 14.01,
+          "import": 1.0,
+          "export": 0.49
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 7.06,
+            "hydro": 3.86,
+            "wind": 1.15,
+            "solar": 0.42,
+            "nuclear": 0.0
+          },
+          "consumption": 13.31,
+          "import": 0.94,
+          "export": 0.48
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 6.7,
+            "hydro": 4.63,
+            "wind": 1.07,
+            "solar": 0.49,
+            "nuclear": 0.0
+          },
+          "consumption": 12.85,
+          "import": 0.9,
+          "export": 0.46
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 7.13,
+            "hydro": 6.11,
+            "wind": 0.94,
+            "solar": 0.56,
+            "nuclear": 0.0
+          },
+          "consumption": 13.37,
+          "import": 0.97,
+          "export": 0.48
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 8.45,
+            "hydro": 7.58,
+            "wind": 0.85,
+            "solar": 0.62,
+            "nuclear": 0.0
+          },
+          "consumption": 15.66,
+          "import": 1.11,
+          "export": 0.56
+        }
+      }
+    },
+    "广东省": {
+      "coords": [
+        113.3,
+        23.1
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 32.94,
+            "hydro": 6.86,
+            "wind": 1.61,
+            "solar": 1.21,
+            "nuclear": 5.1
+          },
+          "consumption": 61.91,
+          "import": 17.44,
+          "export": 1.12
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 33.66,
+            "hydro": 6.84,
+            "wind": 1.55,
+            "solar": 1.14,
+            "nuclear": 4.9
+          },
+          "consumption": 63.97,
+          "import": 17.16,
+          "export": 1.17
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 29.22,
+            "hydro": 6.13,
+            "wind": 1.83,
+            "solar": 1.02,
+            "nuclear": 4.89
+          },
+          "consumption": 54.03,
+          "import": 14.84,
+          "export": 1.01
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 25.69,
+            "hydro": 4.45,
+            "wind": 2.16,
+            "solar": 0.92,
+            "nuclear": 4.95
+          },
+          "consumption": 49.07,
+          "import": 13.72,
+          "export": 0.91
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 27.31,
+            "hydro": 3.54,
+            "wind": 2.42,
+            "solar": 0.74,
+            "nuclear": 4.92
+          },
+          "consumption": 52.43,
+          "import": 14.01,
+          "export": 0.98
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 30.97,
+            "hydro": 2.96,
+            "wind": 2.46,
+            "solar": 0.66,
+            "nuclear": 4.95
+          },
+          "consumption": 59.95,
+          "import": 16.93,
+          "export": 1.12
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 30.92,
+            "hydro": 2.69,
+            "wind": 2.53,
+            "solar": 0.6,
+            "nuclear": 5.14
+          },
+          "consumption": 61.66,
+          "import": 16.95,
+          "export": 1.12
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 28.14,
+            "hydro": 2.71,
+            "wind": 2.43,
+            "solar": 0.64,
+            "nuclear": 4.98
+          },
+          "consumption": 54.2,
+          "import": 14.98,
+          "export": 0.98
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 27.14,
+            "hydro": 3.33,
+            "wind": 2.33,
+            "solar": 0.83,
+            "nuclear": 5.03
+          },
+          "consumption": 52.52,
+          "import": 14.03,
+          "export": 0.96
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 25.7,
+            "hydro": 3.78,
+            "wind": 2.04,
+            "solar": 0.99,
+            "nuclear": 5.07
+          },
+          "consumption": 48.31,
+          "import": 13.72,
+          "export": 0.87
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 27.16,
+            "hydro": 5.13,
+            "wind": 1.89,
+            "solar": 1.13,
+            "nuclear": 5.11
+          },
+          "consumption": 52.18,
+          "import": 13.99,
+          "export": 0.98
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 31.01,
+            "hydro": 6.56,
+            "wind": 1.74,
+            "solar": 1.17,
+            "nuclear": 5.02
+          },
+          "consumption": 60.63,
+          "import": 16.72,
+          "export": 1.13
+        }
+      }
+    },
+    "广西壮族自治区": {
+      "coords": [
+        108.3,
+        22.8
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 8.96,
+            "hydro": 8.24,
+            "wind": 0.82,
+            "solar": 0.59,
+            "nuclear": 1.03
+          },
+          "consumption": 15.4,
+          "import": 0.57,
+          "export": 2.3
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 8.97,
+            "hydro": 8.63,
+            "wind": 0.82,
+            "solar": 0.59,
+            "nuclear": 0.97
+          },
+          "consumption": 15.01,
+          "import": 0.56,
+          "export": 2.37
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 7.5,
+            "hydro": 7.41,
+            "wind": 0.9,
+            "solar": 0.52,
+            "nuclear": 1.03
+          },
+          "consumption": 13.27,
+          "import": 0.5,
+          "export": 1.96
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 6.68,
+            "hydro": 5.29,
+            "wind": 1.1,
+            "solar": 0.44,
+            "nuclear": 0.98
+          },
+          "consumption": 11.87,
+          "import": 0.46,
+          "export": 1.81
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 7.33,
+            "hydro": 4.12,
+            "wind": 1.23,
+            "solar": 0.38,
+            "nuclear": 1.02
+          },
+          "consumption": 12.36,
+          "import": 0.46,
+          "export": 1.92
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 8.2,
+            "hydro": 3.52,
+            "wind": 1.24,
+            "solar": 0.32,
+            "nuclear": 0.99
+          },
+          "consumption": 14.07,
+          "import": 0.56,
+          "export": 2.26
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 8.26,
+            "hydro": 3.34,
+            "wind": 1.21,
+            "solar": 0.3,
+            "nuclear": 1.01
+          },
+          "consumption": 13.92,
+          "import": 0.54,
+          "export": 2.17
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 7.56,
+            "hydro": 3.3,
+            "wind": 1.23,
+            "solar": 0.33,
+            "nuclear": 0.99
+          },
+          "consumption": 12.7,
+          "import": 0.51,
+          "export": 1.98
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 7.27,
+            "hydro": 3.83,
+            "wind": 1.12,
+            "solar": 0.42,
+            "nuclear": 1.01
+          },
+          "consumption": 12.43,
+          "import": 0.47,
+          "export": 1.91
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 6.83,
+            "hydro": 4.51,
+            "wind": 1.06,
+            "solar": 0.49,
+            "nuclear": 0.98
+          },
+          "consumption": 11.88,
+          "import": 0.46,
+          "export": 1.75
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 7.2,
+            "hydro": 6.07,
+            "wind": 0.93,
+            "solar": 0.55,
+            "nuclear": 0.97
+          },
+          "consumption": 12.39,
+          "import": 0.48,
+          "export": 1.91
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 8.18,
+            "hydro": 7.72,
+            "wind": 0.85,
+            "solar": 0.59,
+            "nuclear": 0.98
+          },
+          "consumption": 14.37,
+          "import": 0.54,
+          "export": 2.2
+        }
+      }
+    },
+    "海南省": {
+      "coords": [
+        110.3,
+        20.0
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 2.23,
+            "hydro": 0.42,
+            "wind": 0.24,
+            "solar": 0.24,
+            "nuclear": 0.97
+          },
+          "consumption": 3.44,
+          "import": 0.23,
+          "export": 0.12
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 2.17,
+            "hydro": 0.43,
+            "wind": 0.24,
+            "solar": 0.23,
+            "nuclear": 0.97
+          },
+          "consumption": 3.42,
+          "import": 0.22,
+          "export": 0.12
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 1.95,
+            "hydro": 0.35,
+            "wind": 0.28,
+            "solar": 0.2,
+            "nuclear": 0.99
+          },
+          "consumption": 3.05,
+          "import": 0.2,
+          "export": 0.1
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 1.72,
+            "hydro": 0.27,
+            "wind": 0.34,
+            "solar": 0.18,
+            "nuclear": 1.02
+          },
+          "consumption": 2.77,
+          "import": 0.18,
+          "export": 0.09
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 1.82,
+            "hydro": 0.21,
+            "wind": 0.36,
+            "solar": 0.15,
+            "nuclear": 0.98
+          },
+          "consumption": 2.86,
+          "import": 0.19,
+          "export": 0.1
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 2.06,
+            "hydro": 0.17,
+            "wind": 0.36,
+            "solar": 0.13,
+            "nuclear": 1.01
+          },
+          "consumption": 3.31,
+          "import": 0.22,
+          "export": 0.11
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 2.06,
+            "hydro": 0.16,
+            "wind": 0.37,
+            "solar": 0.12,
+            "nuclear": 1.01
+          },
+          "consumption": 3.22,
+          "import": 0.22,
+          "export": 0.11
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 1.93,
+            "hydro": 0.17,
+            "wind": 0.35,
+            "solar": 0.13,
+            "nuclear": 0.98
+          },
+          "consumption": 2.92,
+          "import": 0.2,
+          "export": 0.1
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 1.76,
+            "hydro": 0.2,
+            "wind": 0.34,
+            "solar": 0.17,
+            "nuclear": 0.98
+          },
+          "consumption": 2.91,
+          "import": 0.18,
+          "export": 0.1
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 1.69,
+            "hydro": 0.23,
+            "wind": 0.32,
+            "solar": 0.2,
+            "nuclear": 1.01
+          },
+          "consumption": 2.73,
+          "import": 0.18,
+          "export": 0.09
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 1.77,
+            "hydro": 0.3,
+            "wind": 0.28,
+            "solar": 0.22,
+            "nuclear": 0.97
+          },
+          "consumption": 2.93,
+          "import": 0.19,
+          "export": 0.1
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 2.11,
+            "hydro": 0.39,
+            "wind": 0.25,
+            "solar": 0.25,
+            "nuclear": 1.03
+          },
+          "consumption": 3.33,
+          "import": 0.22,
+          "export": 0.11
+        }
+      }
+    },
+    "重庆市": {
+      "coords": [
+        106.5,
+        29.6
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 6.52,
+            "hydro": 6.85,
+            "wind": 0.4,
+            "solar": 0.37,
+            "nuclear": 0.0
+          },
+          "consumption": 12.92,
+          "import": 1.14,
+          "export": 0.58
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 6.68,
+            "hydro": 7.17,
+            "wind": 0.4,
+            "solar": 0.35,
+            "nuclear": 0.0
+          },
+          "consumption": 12.37,
+          "import": 1.13,
+          "export": 0.56
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 5.75,
+            "hydro": 6.15,
+            "wind": 0.46,
+            "solar": 0.31,
+            "nuclear": 0.0
+          },
+          "consumption": 10.8,
+          "import": 0.99,
+          "export": 0.51
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 5.16,
+            "hydro": 4.6,
+            "wind": 0.54,
+            "solar": 0.27,
+            "nuclear": 0.0
+          },
+          "consumption": 9.93,
+          "import": 0.9,
+          "export": 0.46
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 5.36,
+            "hydro": 3.6,
+            "wind": 0.58,
+            "solar": 0.23,
+            "nuclear": 0.0
+          },
+          "consumption": 10.21,
+          "import": 0.98,
+          "export": 0.47
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 6.17,
+            "hydro": 3.02,
+            "wind": 0.61,
+            "solar": 0.2,
+            "nuclear": 0.0
+          },
+          "consumption": 12.3,
+          "import": 1.09,
+          "export": 0.55
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 6.22,
+            "hydro": 2.71,
+            "wind": 0.63,
+            "solar": 0.18,
+            "nuclear": 0.0
+          },
+          "consumption": 12.45,
+          "import": 1.1,
+          "export": 0.56
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 5.84,
+            "hydro": 2.73,
+            "wind": 0.6,
+            "solar": 0.2,
+            "nuclear": 0.0
+          },
+          "consumption": 10.77,
+          "import": 0.99,
+          "export": 0.51
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 5.44,
+            "hydro": 3.23,
+            "wind": 0.56,
+            "solar": 0.25,
+            "nuclear": 0.0
+          },
+          "consumption": 10.66,
+          "import": 0.95,
+          "export": 0.48
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 5.19,
+            "hydro": 3.7,
+            "wind": 0.54,
+            "solar": 0.31,
+            "nuclear": 0.0
+          },
+          "consumption": 9.89,
+          "import": 0.88,
+          "export": 0.46
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 5.31,
+            "hydro": 5.07,
+            "wind": 0.47,
+            "solar": 0.34,
+            "nuclear": 0.0
+          },
+          "consumption": 10.54,
+          "import": 0.92,
+          "export": 0.46
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 6.4,
+            "hydro": 6.67,
+            "wind": 0.43,
+            "solar": 0.37,
+            "nuclear": 0.0
+          },
+          "consumption": 12.35,
+          "import": 1.08,
+          "export": 0.56
+        }
+      }
+    },
+    "四川省": {
+      "coords": [
+        104.1,
+        30.7
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 8.48,
+            "hydro": 28.01,
+            "wind": 0.79,
+            "solar": 0.97,
+            "nuclear": 0.0
+          },
+          "consumption": 25.48,
+          "import": 0.0,
+          "export": 9.19
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 8.48,
+            "hydro": 28.09,
+            "wind": 0.78,
+            "solar": 0.92,
+            "nuclear": 0.0
+          },
+          "consumption": 26.02,
+          "import": 0.0,
+          "export": 9.37
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 7.68,
+            "hydro": 24.44,
+            "wind": 0.92,
+            "solar": 0.82,
+            "nuclear": 0.0
+          },
+          "consumption": 21.54,
+          "import": 0.0,
+          "export": 8.01
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 6.97,
+            "hydro": 17.75,
+            "wind": 1.09,
+            "solar": 0.71,
+            "nuclear": 0.0
+          },
+          "consumption": 19.88,
+          "import": 0.0,
+          "export": 7.08
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 7.3,
+            "hydro": 14.29,
+            "wind": 1.21,
+            "solar": 0.61,
+            "nuclear": 0.0
+          },
+          "consumption": 20.39,
+          "import": 0.0,
+          "export": 7.62
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 8.14,
+            "hydro": 11.65,
+            "wind": 1.23,
+            "solar": 0.52,
+            "nuclear": 0.0
+          },
+          "consumption": 24.61,
+          "import": 0.0,
+          "export": 8.99
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 8.16,
+            "hydro": 11.02,
+            "wind": 1.22,
+            "solar": 0.47,
+            "nuclear": 0.0
+          },
+          "consumption": 24.76,
+          "import": 0.0,
+          "export": 8.56
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 7.41,
+            "hydro": 11.28,
+            "wind": 1.23,
+            "solar": 0.52,
+            "nuclear": 0.0
+          },
+          "consumption": 22.57,
+          "import": 0.0,
+          "export": 8.22
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 7.26,
+            "hydro": 13.2,
+            "wind": 1.16,
+            "solar": 0.68,
+            "nuclear": 0.0
+          },
+          "consumption": 20.48,
+          "import": 0.0,
+          "export": 7.75
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 6.79,
+            "hydro": 15.36,
+            "wind": 1.04,
+            "solar": 0.81,
+            "nuclear": 0.0
+          },
+          "consumption": 20.38,
+          "import": 0.0,
+          "export": 7.2
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 7.43,
+            "hydro": 19.46,
+            "wind": 0.95,
+            "solar": 0.9,
+            "nuclear": 0.0
+          },
+          "consumption": 21.24,
+          "import": 0.0,
+          "export": 7.55
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 8.5,
+            "hydro": 25.27,
+            "wind": 0.84,
+            "solar": 0.99,
+            "nuclear": 0.0
+          },
+          "consumption": 23.99,
+          "import": 0.0,
+          "export": 8.76
+        }
+      }
+    },
+    "贵州省": {
+      "coords": [
+        106.7,
+        26.6
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 8.83,
+            "hydro": 11.31,
+            "wind": 0.78,
+            "solar": 0.36,
+            "nuclear": 0.0
+          },
+          "consumption": 13.98,
+          "import": 0.0,
+          "export": 4.5
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 8.85,
+            "hydro": 11.29,
+            "wind": 0.81,
+            "solar": 0.34,
+            "nuclear": 0.0
+          },
+          "consumption": 13.39,
+          "import": 0.0,
+          "export": 4.56
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 7.5,
+            "hydro": 9.39,
+            "wind": 0.88,
+            "solar": 0.31,
+            "nuclear": 0.0
+          },
+          "consumption": 11.93,
+          "import": 0.0,
+          "export": 3.96
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 6.67,
+            "hydro": 7.24,
+            "wind": 1.09,
+            "solar": 0.27,
+            "nuclear": 0.0
+          },
+          "consumption": 10.73,
+          "import": 0.0,
+          "export": 3.69
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 7.4,
+            "hydro": 5.76,
+            "wind": 1.21,
+            "solar": 0.22,
+            "nuclear": 0.0
+          },
+          "consumption": 11.15,
+          "import": 0.0,
+          "export": 3.8
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 8.14,
+            "hydro": 4.78,
+            "wind": 1.24,
+            "solar": 0.19,
+            "nuclear": 0.0
+          },
+          "consumption": 13.0,
+          "import": 0.0,
+          "export": 4.43
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 8.41,
+            "hydro": 4.32,
+            "wind": 1.22,
+            "solar": 0.18,
+            "nuclear": 0.0
+          },
+          "consumption": 13.07,
+          "import": 0.0,
+          "export": 4.48
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 7.52,
+            "hydro": 4.36,
+            "wind": 1.22,
+            "solar": 0.2,
+            "nuclear": 0.0
+          },
+          "consumption": 11.74,
+          "import": 0.0,
+          "export": 4.11
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 7.09,
+            "hydro": 5.14,
+            "wind": 1.18,
+            "solar": 0.26,
+            "nuclear": 0.0
+          },
+          "consumption": 11.53,
+          "import": 0.0,
+          "export": 3.82
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 6.73,
+            "hydro": 5.96,
+            "wind": 1.07,
+            "solar": 0.3,
+            "nuclear": 0.0
+          },
+          "consumption": 10.84,
+          "import": 0.0,
+          "export": 3.61
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 7.3,
+            "hydro": 8.02,
+            "wind": 0.98,
+            "solar": 0.33,
+            "nuclear": 0.0
+          },
+          "consumption": 11.36,
+          "import": 0.0,
+          "export": 3.84
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 8.52,
+            "hydro": 10.58,
+            "wind": 0.85,
+            "solar": 0.36,
+            "nuclear": 0.0
+          },
+          "consumption": 13.0,
+          "import": 0.0,
+          "export": 4.46
+        }
+      }
+    },
+    "云南省": {
+      "coords": [
+        102.7,
+        25.0
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 4.45,
+            "hydro": 27.28,
+            "wind": 1.24,
+            "solar": 0.6,
+            "nuclear": 0.0
+          },
+          "consumption": 17.26,
+          "import": 0.0,
+          "export": 13.96
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 4.38,
+            "hydro": 28.49,
+            "wind": 1.19,
+            "solar": 0.59,
+            "nuclear": 0.0
+          },
+          "consumption": 17.39,
+          "import": 0.0,
+          "export": 14.02
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 3.84,
+            "hydro": 23.79,
+            "wind": 1.36,
+            "solar": 0.51,
+            "nuclear": 0.0
+          },
+          "consumption": 15.16,
+          "import": 0.0,
+          "export": 12.18
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 3.52,
+            "hydro": 17.92,
+            "wind": 1.6,
+            "solar": 0.44,
+            "nuclear": 0.0
+          },
+          "consumption": 13.52,
+          "import": 0.0,
+          "export": 10.85
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 3.6,
+            "hydro": 13.91,
+            "wind": 1.83,
+            "solar": 0.38,
+            "nuclear": 0.0
+          },
+          "consumption": 14.12,
+          "import": 0.0,
+          "export": 11.13
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 4.16,
+            "hydro": 12.33,
+            "wind": 1.83,
+            "solar": 0.33,
+            "nuclear": 0.0
+          },
+          "consumption": 16.31,
+          "import": 0.0,
+          "export": 12.97
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 4.18,
+            "hydro": 10.98,
+            "wind": 1.87,
+            "solar": 0.3,
+            "nuclear": 0.0
+          },
+          "consumption": 16.3,
+          "import": 0.0,
+          "export": 12.9
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 3.88,
+            "hydro": 11.1,
+            "wind": 1.82,
+            "solar": 0.32,
+            "nuclear": 0.0
+          },
+          "consumption": 14.77,
+          "import": 0.0,
+          "export": 11.76
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 3.62,
+            "hydro": 13.36,
+            "wind": 1.7,
+            "solar": 0.42,
+            "nuclear": 0.0
+          },
+          "consumption": 14.37,
+          "import": 0.0,
+          "export": 11.08
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 3.44,
+            "hydro": 14.73,
+            "wind": 1.58,
+            "solar": 0.5,
+            "nuclear": 0.0
+          },
+          "consumption": 13.26,
+          "import": 0.0,
+          "export": 11.0
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 3.52,
+            "hydro": 19.52,
+            "wind": 1.46,
+            "solar": 0.54,
+            "nuclear": 0.0
+          },
+          "consumption": 14.21,
+          "import": 0.0,
+          "export": 11.65
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 4.19,
+            "hydro": 26.22,
+            "wind": 1.28,
+            "solar": 0.6,
+            "nuclear": 0.0
+          },
+          "consumption": 16.35,
+          "import": 0.0,
+          "export": 13.29
+        }
+      }
+    },
+    "西藏自治区": {
+      "coords": [
+        91.1,
+        29.6
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 0.22,
+            "hydro": 2.13,
+            "wind": 0.0,
+            "solar": 0.12,
+            "nuclear": 0.0
+          },
+          "consumption": 1.69,
+          "import": 0.0,
+          "export": 0.57
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 0.21,
+            "hydro": 2.12,
+            "wind": 0.0,
+            "solar": 0.11,
+            "nuclear": 0.0
+          },
+          "consumption": 1.71,
+          "import": 0.0,
+          "export": 0.58
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 0.19,
+            "hydro": 1.82,
+            "wind": 0.0,
+            "solar": 0.11,
+            "nuclear": 0.0
+          },
+          "consumption": 1.47,
+          "import": 0.0,
+          "export": 0.5
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 0.17,
+            "hydro": 1.34,
+            "wind": 0.0,
+            "solar": 0.09,
+            "nuclear": 0.0
+          },
+          "consumption": 1.39,
+          "import": 0.0,
+          "export": 0.45
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 0.18,
+            "hydro": 1.04,
+            "wind": 0.0,
+            "solar": 0.07,
+            "nuclear": 0.0
+          },
+          "consumption": 1.38,
+          "import": 0.0,
+          "export": 0.47
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 0.21,
+            "hydro": 0.9,
+            "wind": 0.0,
+            "solar": 0.06,
+            "nuclear": 0.0
+          },
+          "consumption": 1.68,
+          "import": 0.0,
+          "export": 0.54
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 0.2,
+            "hydro": 0.84,
+            "wind": 0.0,
+            "solar": 0.06,
+            "nuclear": 0.0
+          },
+          "consumption": 1.6,
+          "import": 0.0,
+          "export": 0.55
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 0.2,
+            "hydro": 0.81,
+            "wind": 0.0,
+            "solar": 0.07,
+            "nuclear": 0.0
+          },
+          "consumption": 1.54,
+          "import": 0.0,
+          "export": 0.5
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 0.18,
+            "hydro": 0.97,
+            "wind": 0.0,
+            "solar": 0.09,
+            "nuclear": 0.0
+          },
+          "consumption": 1.45,
+          "import": 0.0,
+          "export": 0.47
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 0.17,
+            "hydro": 1.13,
+            "wind": 0.0,
+            "solar": 0.1,
+            "nuclear": 0.0
+          },
+          "consumption": 1.33,
+          "import": 0.0,
+          "export": 0.45
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 0.18,
+            "hydro": 1.5,
+            "wind": 0.0,
+            "solar": 0.11,
+            "nuclear": 0.0
+          },
+          "consumption": 1.41,
+          "import": 0.0,
+          "export": 0.49
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 0.21,
+            "hydro": 1.9,
+            "wind": 0.0,
+            "solar": 0.12,
+            "nuclear": 0.0
+          },
+          "consumption": 1.7,
+          "import": 0.0,
+          "export": 0.54
+        }
+      }
+    },
+    "陕西省": {
+      "coords": [
+        108.9,
+        34.3
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 16.75,
+            "hydro": 1.08,
+            "wind": 1.22,
+            "solar": 0.98,
+            "nuclear": 0.0
+          },
+          "consumption": 18.59,
+          "import": 0.57,
+          "export": 2.31
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 16.16,
+            "hydro": 1.09,
+            "wind": 1.2,
+            "solar": 0.93,
+            "nuclear": 0.0
+          },
+          "consumption": 17.95,
+          "import": 0.58,
+          "export": 2.27
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 14.62,
+            "hydro": 0.99,
+            "wind": 1.39,
+            "solar": 0.83,
+            "nuclear": 0.0
+          },
+          "consumption": 16.26,
+          "import": 0.51,
+          "export": 2.03
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 12.79,
+            "hydro": 0.91,
+            "wind": 1.64,
+            "solar": 0.7,
+            "nuclear": 0.0
+          },
+          "consumption": 14.16,
+          "import": 0.45,
+          "export": 1.77
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 13.35,
+            "hydro": 0.82,
+            "wind": 1.78,
+            "solar": 0.6,
+            "nuclear": 0.0
+          },
+          "consumption": 15.19,
+          "import": 0.47,
+          "export": 1.92
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 15.25,
+            "hydro": 0.68,
+            "wind": 1.91,
+            "solar": 0.52,
+            "nuclear": 0.0
+          },
+          "consumption": 17.98,
+          "import": 0.55,
+          "export": 2.13
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 16.11,
+            "hydro": 0.64,
+            "wind": 1.9,
+            "solar": 0.47,
+            "nuclear": 0.0
+          },
+          "consumption": 17.24,
+          "import": 0.56,
+          "export": 2.17
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 14.38,
+            "hydro": 0.64,
+            "wind": 1.79,
+            "solar": 0.53,
+            "nuclear": 0.0
+          },
+          "consumption": 15.9,
+          "import": 0.49,
+          "export": 2.02
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 13.32,
+            "hydro": 0.76,
+            "wind": 1.75,
+            "solar": 0.66,
+            "nuclear": 0.0
+          },
+          "consumption": 14.87,
+          "import": 0.47,
+          "export": 1.92
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 12.45,
+            "hydro": 0.86,
+            "wind": 1.6,
+            "solar": 0.82,
+            "nuclear": 0.0
+          },
+          "consumption": 14.08,
+          "import": 0.44,
+          "export": 1.79
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 13.72,
+            "hydro": 0.98,
+            "wind": 1.41,
+            "solar": 0.9,
+            "nuclear": 0.0
+          },
+          "consumption": 15.45,
+          "import": 0.48,
+          "export": 1.86
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 16.14,
+            "hydro": 1.08,
+            "wind": 1.28,
+            "solar": 0.93,
+            "nuclear": 0.0
+          },
+          "consumption": 17.54,
+          "import": 0.56,
+          "export": 2.22
+        }
+      }
+    },
+    "甘肃省": {
+      "coords": [
+        103.8,
+        36.1
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 6.42,
+            "hydro": 3.28,
+            "wind": 3.24,
+            "solar": 2.45,
+            "nuclear": 0.0
+          },
+          "consumption": 11.22,
+          "import": 0.58,
+          "export": 5.78
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 6.51,
+            "hydro": 3.39,
+            "wind": 3.16,
+            "solar": 2.25,
+            "nuclear": 0.0
+          },
+          "consumption": 11.21,
+          "import": 0.58,
+          "export": 5.78
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 5.74,
+            "hydro": 3.05,
+            "wind": 3.64,
+            "solar": 2.14,
+            "nuclear": 0.0
+          },
+          "consumption": 9.88,
+          "import": 0.5,
+          "export": 5.0
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 5.21,
+            "hydro": 2.67,
+            "wind": 4.28,
+            "solar": 1.84,
+            "nuclear": 0.0
+          },
+          "consumption": 9.0,
+          "import": 0.44,
+          "export": 4.5
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 5.45,
+            "hydro": 2.4,
+            "wind": 4.94,
+            "solar": 1.54,
+            "nuclear": 0.0
+          },
+          "consumption": 9.29,
+          "import": 0.49,
+          "export": 4.77
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 6.22,
+            "hydro": 2.12,
+            "wind": 5.08,
+            "solar": 1.34,
+            "nuclear": 0.0
+          },
+          "consumption": 10.68,
+          "import": 0.54,
+          "export": 5.42
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 6.1,
+            "hydro": 1.9,
+            "wind": 5.09,
+            "solar": 1.2,
+            "nuclear": 0.0
+          },
+          "consumption": 11.0,
+          "import": 0.55,
+          "export": 5.57
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 5.56,
+            "hydro": 1.95,
+            "wind": 4.83,
+            "solar": 1.28,
+            "nuclear": 0.0
+          },
+          "consumption": 10.01,
+          "import": 0.49,
+          "export": 5.09
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 5.43,
+            "hydro": 2.24,
+            "wind": 4.64,
+            "solar": 1.73,
+            "nuclear": 0.0
+          },
+          "consumption": 9.25,
+          "import": 0.48,
+          "export": 4.82
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 5.24,
+            "hydro": 2.48,
+            "wind": 4.1,
+            "solar": 1.99,
+            "nuclear": 0.0
+          },
+          "consumption": 9.06,
+          "import": 0.44,
+          "export": 4.57
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 5.49,
+            "hydro": 2.93,
+            "wind": 3.85,
+            "solar": 2.23,
+            "nuclear": 0.0
+          },
+          "consumption": 9.76,
+          "import": 0.48,
+          "export": 4.83
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 6.35,
+            "hydro": 3.23,
+            "wind": 3.32,
+            "solar": 2.44,
+            "nuclear": 0.0
+          },
+          "consumption": 11.26,
+          "import": 0.56,
+          "export": 5.34
+        }
+      }
+    },
+    "青海省": {
+      "coords": [
+        101.8,
+        36.6
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 1.11,
+            "hydro": 3.25,
+            "wind": 0.78,
+            "solar": 1.82,
+            "nuclear": 0.0
+          },
+          "consumption": 5.6,
+          "import": 1.15,
+          "export": 1.71
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 1.09,
+            "hydro": 3.31,
+            "wind": 0.79,
+            "solar": 1.7,
+            "nuclear": 0.0
+          },
+          "consumption": 5.78,
+          "import": 1.17,
+          "export": 1.7
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 0.95,
+            "hydro": 2.92,
+            "wind": 0.92,
+            "solar": 1.55,
+            "nuclear": 0.0
+          },
+          "consumption": 4.96,
+          "import": 0.98,
+          "export": 1.54
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 0.87,
+            "hydro": 2.71,
+            "wind": 1.13,
+            "solar": 1.37,
+            "nuclear": 0.0
+          },
+          "consumption": 4.45,
+          "import": 0.9,
+          "export": 1.37
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 0.89,
+            "hydro": 2.34,
+            "wind": 1.19,
+            "solar": 1.13,
+            "nuclear": 0.0
+          },
+          "consumption": 4.66,
+          "import": 0.97,
+          "export": 1.47
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 1.07,
+            "hydro": 2.05,
+            "wind": 1.25,
+            "solar": 0.96,
+            "nuclear": 0.0
+          },
+          "consumption": 5.44,
+          "import": 1.1,
+          "export": 1.6
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 1.03,
+            "hydro": 1.96,
+            "wind": 1.24,
+            "solar": 0.91,
+            "nuclear": 0.0
+          },
+          "consumption": 5.53,
+          "import": 1.1,
+          "export": 1.68
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 0.93,
+            "hydro": 2.0,
+            "wind": 1.22,
+            "solar": 0.96,
+            "nuclear": 0.0
+          },
+          "consumption": 4.97,
+          "import": 0.98,
+          "export": 1.49
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 0.92,
+            "hydro": 2.3,
+            "wind": 1.18,
+            "solar": 1.24,
+            "nuclear": 0.0
+          },
+          "consumption": 4.85,
+          "import": 0.96,
+          "export": 1.39
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 0.86,
+            "hydro": 2.51,
+            "wind": 1.05,
+            "solar": 1.46,
+            "nuclear": 0.0
+          },
+          "consumption": 4.56,
+          "import": 0.88,
+          "export": 1.38
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 0.92,
+            "hydro": 3.0,
+            "wind": 0.96,
+            "solar": 1.64,
+            "nuclear": 0.0
+          },
+          "consumption": 4.63,
+          "import": 0.93,
+          "export": 1.39
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 1.07,
+            "hydro": 3.22,
+            "wind": 0.85,
+            "solar": 1.79,
+            "nuclear": 0.0
+          },
+          "consumption": 5.41,
+          "import": 1.08,
+          "export": 1.63
+        }
+      }
+    },
+    "宁夏回族自治区": {
+      "coords": [
+        106.3,
+        38.5
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 13.35,
+            "hydro": 0.56,
+            "wind": 2.03,
+            "solar": 1.19,
+            "nuclear": 0.0
+          },
+          "consumption": 11.21,
+          "import": 0.0,
+          "export": 7.02
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 13.18,
+            "hydro": 0.54,
+            "wind": 1.96,
+            "solar": 1.15,
+            "nuclear": 0.0
+          },
+          "consumption": 11.52,
+          "import": 0.0,
+          "export": 6.78
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 11.27,
+            "hydro": 0.49,
+            "wind": 2.2,
+            "solar": 1.03,
+            "nuclear": 0.0
+          },
+          "consumption": 10.2,
+          "import": 0.0,
+          "export": 5.83
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 10.47,
+            "hydro": 0.45,
+            "wind": 2.68,
+            "solar": 0.89,
+            "nuclear": 0.0
+          },
+          "consumption": 9.01,
+          "import": 0.0,
+          "export": 5.32
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 11.15,
+            "hydro": 0.39,
+            "wind": 2.98,
+            "solar": 0.75,
+            "nuclear": 0.0
+          },
+          "consumption": 9.36,
+          "import": 0.0,
+          "export": 5.8
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 12.27,
+            "hydro": 0.34,
+            "wind": 3.19,
+            "solar": 0.67,
+            "nuclear": 0.0
+          },
+          "consumption": 11.21,
+          "import": 0.0,
+          "export": 6.65
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 12.65,
+            "hydro": 0.33,
+            "wind": 3.08,
+            "solar": 0.61,
+            "nuclear": 0.0
+          },
+          "consumption": 10.71,
+          "import": 0.0,
+          "export": 6.58
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 11.15,
+            "hydro": 0.33,
+            "wind": 3.06,
+            "solar": 0.64,
+            "nuclear": 0.0
+          },
+          "consumption": 9.98,
+          "import": 0.0,
+          "export": 6.03
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 11.04,
+            "hydro": 0.37,
+            "wind": 2.79,
+            "solar": 0.86,
+            "nuclear": 0.0
+          },
+          "consumption": 9.34,
+          "import": 0.0,
+          "export": 5.62
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 10.5,
+            "hydro": 0.41,
+            "wind": 2.64,
+            "solar": 0.98,
+            "nuclear": 0.0
+          },
+          "consumption": 8.95,
+          "import": 0.0,
+          "export": 5.26
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 10.69,
+            "hydro": 0.49,
+            "wind": 2.33,
+            "solar": 1.13,
+            "nuclear": 0.0
+          },
+          "consumption": 9.57,
+          "import": 0.0,
+          "export": 5.8
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 12.91,
+            "hydro": 0.56,
+            "wind": 2.11,
+            "solar": 1.2,
+            "nuclear": 0.0
+          },
+          "consumption": 11.27,
+          "import": 0.0,
+          "export": 6.56
+        }
+      }
+    },
+    "新疆维吾尔自治区": {
+      "coords": [
+        87.6,
+        43.8
+      ],
+      "monthly": {
+        "2024-07": {
+          "generation": {
+            "thermal": 19.29,
+            "hydro": 2.18,
+            "wind": 3.15,
+            "solar": 2.46,
+            "nuclear": 0.0
+          },
+          "consumption": 20.15,
+          "import": 0.0,
+          "export": 9.22
+        },
+        "2024-08": {
+          "generation": {
+            "thermal": 19.98,
+            "hydro": 2.27,
+            "wind": 3.29,
+            "solar": 2.24,
+            "nuclear": 0.0
+          },
+          "consumption": 20.41,
+          "import": 0.0,
+          "export": 9.43
+        },
+        "2024-09": {
+          "generation": {
+            "thermal": 16.64,
+            "hydro": 2.06,
+            "wind": 3.54,
+            "solar": 2.14,
+            "nuclear": 0.0
+          },
+          "consumption": 17.84,
+          "import": 0.0,
+          "export": 8.17
+        },
+        "2024-10": {
+          "generation": {
+            "thermal": 15.09,
+            "hydro": 1.81,
+            "wind": 4.48,
+            "solar": 1.82,
+            "nuclear": 0.0
+          },
+          "consumption": 15.74,
+          "import": 0.0,
+          "export": 7.39
+        },
+        "2024-11": {
+          "generation": {
+            "thermal": 16.31,
+            "hydro": 1.61,
+            "wind": 4.71,
+            "solar": 1.54,
+            "nuclear": 0.0
+          },
+          "consumption": 17.09,
+          "import": 0.0,
+          "export": 7.6
+        },
+        "2024-12": {
+          "generation": {
+            "thermal": 18.35,
+            "hydro": 1.38,
+            "wind": 4.92,
+            "solar": 1.3,
+            "nuclear": 0.0
+          },
+          "consumption": 20.3,
+          "import": 0.0,
+          "export": 8.6
+        },
+        "2025-01": {
+          "generation": {
+            "thermal": 19.05,
+            "hydro": 1.33,
+            "wind": 5.1,
+            "solar": 1.19,
+            "nuclear": 0.0
+          },
+          "consumption": 19.9,
+          "import": 0.0,
+          "export": 8.94
+        },
+        "2025-02": {
+          "generation": {
+            "thermal": 17.46,
+            "hydro": 1.33,
+            "wind": 4.93,
+            "solar": 1.29,
+            "nuclear": 0.0
+          },
+          "consumption": 17.89,
+          "import": 0.0,
+          "export": 7.9
+        },
+        "2025-03": {
+          "generation": {
+            "thermal": 15.89,
+            "hydro": 1.47,
+            "wind": 4.72,
+            "solar": 1.73,
+            "nuclear": 0.0
+          },
+          "consumption": 17.25,
+          "import": 0.0,
+          "export": 7.81
+        },
+        "2025-04": {
+          "generation": {
+            "thermal": 15.57,
+            "hydro": 1.74,
+            "wind": 4.27,
+            "solar": 1.97,
+            "nuclear": 0.0
+          },
+          "consumption": 15.88,
+          "import": 0.0,
+          "export": 7.28
+        },
+        "2025-05": {
+          "generation": {
+            "thermal": 15.88,
+            "hydro": 2.03,
+            "wind": 3.9,
+            "solar": 2.26,
+            "nuclear": 0.0
+          },
+          "consumption": 17.61,
+          "import": 0.0,
+          "export": 7.39
+        },
+        "2025-06": {
+          "generation": {
+            "thermal": 18.93,
+            "hydro": 2.26,
+            "wind": 3.5,
+            "solar": 2.36,
+            "nuclear": 0.0
+          },
+          "consumption": 20.32,
+          "import": 0.0,
+          "export": 8.93
+        }
+      }
+    }
+  },
+  "flows": [
+    {
+      "from": "内蒙古自治区",
+      "to": "北京市",
+      "from_coords": [
+        111.7,
+        40.8
+      ],
+      "to_coords": [
+        116.4,
+        39.9
+      ],
+      "monthly": {
+        "2024-07": 4.53,
+        "2024-08": 4.73,
+        "2024-09": 3.92,
+        "2024-10": 3.68,
+        "2024-11": 3.71,
+        "2024-12": 4.46,
+        "2025-01": 4.44,
+        "2025-02": 4.09,
+        "2025-03": 3.79,
+        "2025-04": 3.55,
+        "2025-05": 3.74,
+        "2025-06": 4.29
+      }
+    },
+    {
+      "from": "内蒙古自治区",
+      "to": "河北省",
+      "from_coords": [
+        111.7,
+        40.8
+      ],
+      "to_coords": [
+        114.5,
+        38.0
+      ],
+      "monthly": {
+        "2024-07": 2.83,
+        "2024-08": 2.81,
+        "2024-09": 2.43,
+        "2024-10": 2.23,
+        "2024-11": 2.41,
+        "2024-12": 2.83,
+        "2025-01": 2.81,
+        "2025-02": 2.5,
+        "2025-03": 2.36,
+        "2025-04": 2.26,
+        "2025-05": 2.32,
+        "2025-06": 2.75
+      }
+    },
+    {
+      "from": "内蒙古自治区",
+      "to": "山东省",
+      "from_coords": [
+        111.7,
+        40.8
+      ],
+      "to_coords": [
+        117.0,
+        36.7
+      ],
+      "monthly": {
+        "2024-07": 2.35,
+        "2024-08": 2.32,
+        "2024-09": 2.02,
+        "2024-10": 1.76,
+        "2024-11": 1.85,
+        "2024-12": 2.25,
+        "2025-01": 2.17,
+        "2025-02": 1.98,
+        "2025-03": 1.95,
+        "2025-04": 1.75,
+        "2025-05": 1.86,
+        "2025-06": 2.18
+      }
+    },
+    {
+      "from": "内蒙古自治区",
+      "to": "辽宁省",
+      "from_coords": [
+        111.7,
+        40.8
+      ],
+      "to_coords": [
+        123.4,
+        41.8
+      ],
+      "monthly": {
+        "2024-07": 1.75,
+        "2024-08": 1.73,
+        "2024-09": 1.54,
+        "2024-10": 1.32,
+        "2024-11": 1.43,
+        "2024-12": 1.66,
+        "2025-01": 1.65,
+        "2025-02": 1.46,
+        "2025-03": 1.46,
+        "2025-04": 1.32,
+        "2025-05": 1.46,
+        "2025-06": 1.62
+      }
+    },
+    {
+      "from": "山西省",
+      "to": "河北省",
+      "from_coords": [
+        112.5,
+        37.9
+      ],
+      "to_coords": [
+        114.5,
+        38.0
+      ],
+      "monthly": {
+        "2024-07": 2.24,
+        "2024-08": 2.26,
+        "2024-09": 1.96,
+        "2024-10": 1.82,
+        "2024-11": 1.93,
+        "2024-12": 2.23,
+        "2025-01": 2.17,
+        "2025-02": 1.97,
+        "2025-03": 1.87,
+        "2025-04": 1.75,
+        "2025-05": 1.91,
+        "2025-06": 2.24
+      }
+    },
+    {
+      "from": "山西省",
+      "to": "江苏省",
+      "from_coords": [
+        112.5,
+        37.9
+      ],
+      "to_coords": [
+        118.8,
+        32.0
+      ],
+      "monthly": {
+        "2024-07": 1.69,
+        "2024-08": 1.71,
+        "2024-09": 1.49,
+        "2024-10": 1.33,
+        "2024-11": 1.44,
+        "2024-12": 1.66,
+        "2025-01": 1.62,
+        "2025-02": 1.46,
+        "2025-03": 1.4,
+        "2025-04": 1.33,
+        "2025-05": 1.39,
+        "2025-06": 1.68
+      }
+    },
+    {
+      "from": "山西省",
+      "to": "山东省",
+      "from_coords": [
+        112.5,
+        37.9
+      ],
+      "to_coords": [
+        117.0,
+        36.7
+      ],
+      "monthly": {
+        "2024-07": 1.14,
+        "2024-08": 1.14,
+        "2024-09": 1.0,
+        "2024-10": 0.91,
+        "2024-11": 0.93,
+        "2024-12": 1.1,
+        "2025-01": 1.08,
+        "2025-02": 1.02,
+        "2025-03": 0.94,
+        "2025-04": 0.9,
+        "2025-05": 0.94,
+        "2025-06": 1.1
+      }
+    },
+    {
+      "from": "云南省",
+      "to": "广东省",
+      "from_coords": [
+        102.7,
+        25.0
+      ],
+      "to_coords": [
+        113.3,
+        23.1
+      ],
+      "monthly": {
+        "2024-07": 6.79,
+        "2024-08": 6.8,
+        "2024-09": 5.84,
+        "2024-10": 5.48,
+        "2024-11": 5.76,
+        "2024-12": 6.44,
+        "2025-01": 6.54,
+        "2025-02": 6.01,
+        "2025-03": 5.86,
+        "2025-04": 5.43,
+        "2025-05": 5.72,
+        "2025-06": 6.73
+      }
+    },
+    {
+      "from": "贵州省",
+      "to": "广东省",
+      "from_coords": [
+        106.7,
+        26.6
+      ],
+      "to_coords": [
+        113.3,
+        23.1
+      ],
+      "monthly": {
+        "2024-07": 2.34,
+        "2024-08": 2.29,
+        "2024-09": 2.0,
+        "2024-10": 1.84,
+        "2024-11": 1.9,
+        "2024-12": 2.25,
+        "2025-01": 2.2,
+        "2025-02": 1.95,
+        "2025-03": 1.95,
+        "2025-04": 1.82,
+        "2025-05": 1.9,
+        "2025-06": 2.25
+      }
+    },
+    {
+      "from": "四川省",
+      "to": "江苏省",
+      "from_coords": [
+        104.1,
+        30.7
+      ],
+      "to_coords": [
+        118.8,
+        32.0
+      ],
+      "monthly": {
+        "2024-07": 1.76,
+        "2024-08": 1.74,
+        "2024-09": 1.51,
+        "2024-10": 1.32,
+        "2024-11": 1.45,
+        "2024-12": 1.62,
+        "2025-01": 1.7,
+        "2025-02": 1.54,
+        "2025-03": 1.45,
+        "2025-04": 1.32,
+        "2025-05": 1.42,
+        "2025-06": 1.7
+      }
+    },
+    {
+      "from": "四川省",
+      "to": "浙江省",
+      "from_coords": [
+        104.1,
+        30.7
+      ],
+      "to_coords": [
+        120.2,
+        30.3
+      ],
+      "monthly": {
+        "2024-07": 1.15,
+        "2024-08": 1.18,
+        "2024-09": 1.01,
+        "2024-10": 0.92,
+        "2024-11": 0.94,
+        "2024-12": 1.13,
+        "2025-01": 1.13,
+        "2025-02": 0.97,
+        "2025-03": 0.94,
+        "2025-04": 0.89,
+        "2025-05": 0.94,
+        "2025-06": 1.09
+      }
+    },
+    {
+      "from": "四川省",
+      "to": "上海市",
+      "from_coords": [
+        104.1,
+        30.7
+      ],
+      "to_coords": [
+        121.5,
+        31.2
+      ],
+      "monthly": {
+        "2024-07": 0.92,
+        "2024-08": 0.94,
+        "2024-09": 0.81,
+        "2024-10": 0.73,
+        "2024-11": 0.76,
+        "2024-12": 0.88,
+        "2025-01": 0.88,
+        "2025-02": 0.78,
+        "2025-03": 0.76,
+        "2025-04": 0.73,
+        "2025-05": 0.78,
+        "2025-06": 0.9
+      }
+    },
+    {
+      "from": "湖北省",
+      "to": "江苏省",
+      "from_coords": [
+        114.3,
+        30.6
+      ],
+      "to_coords": [
+        118.8,
+        32.0
+      ],
+      "monthly": {
+        "2024-07": 1.15,
+        "2024-08": 1.12,
+        "2024-09": 0.99,
+        "2024-10": 0.9,
+        "2024-11": 0.94,
+        "2024-12": 1.09,
+        "2025-01": 1.09,
+        "2025-02": 1.0,
+        "2025-03": 0.96,
+        "2025-04": 0.88,
+        "2025-05": 0.94,
+        "2025-06": 1.08
+      }
+    },
+    {
+      "from": "湖北省",
+      "to": "上海市",
+      "from_coords": [
+        114.3,
+        30.6
+      ],
+      "to_coords": [
+        121.5,
+        31.2
+      ],
+      "monthly": {
+        "2024-07": 0.58,
+        "2024-08": 0.58,
+        "2024-09": 0.49,
+        "2024-10": 0.46,
+        "2024-11": 0.47,
+        "2024-12": 0.54,
+        "2025-01": 0.56,
+        "2025-02": 0.51,
+        "2025-03": 0.49,
+        "2025-04": 0.44,
+        "2025-05": 0.48,
+        "2025-06": 0.54
+      }
+    },
+    {
+      "from": "新疆维吾尔自治区",
+      "to": "河南省",
+      "from_coords": [
+        87.6,
+        43.8
+      ],
+      "to_coords": [
+        113.6,
+        34.8
+      ],
+      "monthly": {
+        "2024-07": 1.13,
+        "2024-08": 1.15,
+        "2024-09": 1.01,
+        "2024-10": 0.88,
+        "2024-11": 0.97,
+        "2024-12": 1.08,
+        "2025-01": 1.13,
+        "2025-02": 1.0,
+        "2025-03": 0.97,
+        "2025-04": 0.89,
+        "2025-05": 0.95,
+        "2025-06": 1.11
+      }
+    },
+    {
+      "from": "新疆维吾尔自治区",
+      "to": "安徽省",
+      "from_coords": [
+        87.6,
+        43.8
+      ],
+      "to_coords": [
+        117.3,
+        31.8
+      ],
+      "monthly": {
+        "2024-07": 0.9,
+        "2024-08": 0.9,
+        "2024-09": 0.82,
+        "2024-10": 0.73,
+        "2024-11": 0.77,
+        "2024-12": 0.9,
+        "2025-01": 0.9,
+        "2025-02": 0.8,
+        "2025-03": 0.74,
+        "2025-04": 0.71,
+        "2025-05": 0.76,
+        "2025-06": 0.86
+      }
+    },
+    {
+      "from": "宁夏回族自治区",
+      "to": "山东省",
+      "from_coords": [
+        106.3,
+        38.5
+      ],
+      "to_coords": [
+        117.0,
+        36.7
+      ],
+      "monthly": {
+        "2024-07": 1.17,
+        "2024-08": 1.18,
+        "2024-09": 0.97,
+        "2024-10": 0.88,
+        "2024-11": 0.97,
+        "2024-12": 1.12,
+        "2025-01": 1.08,
+        "2025-02": 1.0,
+        "2025-03": 0.97,
+        "2025-04": 0.91,
+        "2025-05": 0.94,
+        "2025-06": 1.12
+      }
+    },
+    {
+      "from": "宁夏回族自治区",
+      "to": "浙江省",
+      "from_coords": [
+        106.3,
+        38.5
+      ],
+      "to_coords": [
+        120.2,
+        30.3
+      ],
+      "monthly": {
+        "2024-07": 0.58,
+        "2024-08": 0.58,
+        "2024-09": 0.49,
+        "2024-10": 0.44,
+        "2024-11": 0.47,
+        "2024-12": 0.55,
+        "2025-01": 0.54,
+        "2025-02": 0.51,
+        "2025-03": 0.48,
+        "2025-04": 0.45,
+        "2025-05": 0.47,
+        "2025-06": 0.56
+      }
+    },
+    {
+      "from": "甘肃省",
+      "to": "四川省",
+      "from_coords": [
+        103.8,
+        36.1
+      ],
+      "to_coords": [
+        104.1,
+        30.7
+      ],
+      "monthly": {
+        "2024-07": 0.58,
+        "2024-08": 0.58,
+        "2024-09": 0.49,
+        "2024-10": 0.45,
+        "2024-11": 0.47,
+        "2024-12": 0.55,
+        "2025-01": 0.57,
+        "2025-02": 0.51,
+        "2025-03": 0.48,
+        "2025-04": 0.45,
+        "2025-05": 0.47,
+        "2025-06": 0.55
+      }
+    },
+    {
+      "from": "安徽省",
+      "to": "浙江省",
+      "from_coords": [
+        117.3,
+        31.8
+      ],
+      "to_coords": [
+        120.2,
+        30.3
+      ],
+      "monthly": {
+        "2024-07": 0.56,
+        "2024-08": 0.58,
+        "2024-09": 0.51,
+        "2024-10": 0.44,
+        "2024-11": 0.49,
+        "2024-12": 0.55,
+        "2025-01": 0.55,
+        "2025-02": 0.49,
+        "2025-03": 0.47,
+        "2025-04": 0.46,
+        "2025-05": 0.47,
+        "2025-06": 0.57
+      }
+    },
+    {
+      "from": "陕西省",
+      "to": "河北省",
+      "from_coords": [
+        108.9,
+        34.3
+      ],
+      "to_coords": [
+        114.5,
+        38.0
+      ],
+      "monthly": {
+        "2024-07": 0.58,
+        "2024-08": 0.57,
+        "2024-09": 0.5,
+        "2024-10": 0.45,
+        "2024-11": 0.47,
+        "2024-12": 0.55,
+        "2025-01": 0.56,
+        "2025-02": 0.51,
+        "2025-03": 0.47,
+        "2025-04": 0.44,
+        "2025-05": 0.48,
+        "2025-06": 0.56
+      }
+    },
+    {
+      "from": "黑龙江省",
+      "to": "辽宁省",
+      "from_coords": [
+        126.6,
+        45.7
+      ],
+      "to_coords": [
+        123.4,
+        41.8
+      ],
+      "monthly": {
+        "2024-07": 0.35,
+        "2024-08": 0.34,
+        "2024-09": 0.3,
+        "2024-10": 0.27,
+        "2024-11": 0.28,
+        "2024-12": 0.32,
+        "2025-01": 0.32,
+        "2025-02": 0.31,
+        "2025-03": 0.29,
+        "2025-04": 0.28,
+        "2025-05": 0.28,
+        "2025-06": 0.33
+      }
+    }
+  ]
+}
